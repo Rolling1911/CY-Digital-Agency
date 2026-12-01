@@ -282,6 +282,11 @@ export default function WebDesignPage() {
           el: "Κατασκευή Ιστοσελίδων στη Λάρνακα",
           en: "Web Design in Larnaca",
         },
+        {
+          href: "/kataskevi-istoselidon-lefkosia",
+          el: "Κατασκευή Ιστοσελίδων στη Λευκωσία",
+          en: "Web Design in Nicosia",
+        },
         { href: "/ypiresies/social-media", el: "Social Media Management", en: "Social Media Management" },
         { href: "/ypiresies/grafistika", el: "Γραφιστικά & Branding", en: "Graphic Design & Branding" },
         { href: "/ypiresies/dimioyrgia-periekhomenou", el: "Δημιουργία Περιεχομένου", en: "Content Creation" },

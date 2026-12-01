@@ -13,6 +13,7 @@ const AboutPage = lazy(() => import("@/pages/AboutPage"));
 const ContactPage = lazy(() => import("@/pages/ContactPage"));
 const WebDesignPage = lazy(() => import("@/pages/WebDesignPage"));
 const LarnacaWebDesignPage = lazy(() => import("@/pages/LarnacaWebDesignPage"));
+const NicosiaWebDesignPage = lazy(() => import("@/pages/NicosiaWebDesignPage"));
 const SocialMediaPage = lazy(() => import("@/pages/SocialMediaPage"));
 const GraphicDesignPage = lazy(() => import("@/pages/GraphicDesignPage"));
 const ContentCreationPage = lazy(() => import("@/pages/ContentCreationPage"));
@@ -60,6 +61,8 @@ function Router() {
 
         <Route path="/kataskevi-istoselidon-larnaka" component={LarnacaWebDesignPage} />
         <Route path="/en/web-design-larnaca" component={LarnacaWebDesignPage} />
+        <Route path="/kataskevi-istoselidon-lefkosia" component={NicosiaWebDesignPage} />
+        <Route path="/en/web-design-nicosia" component={NicosiaWebDesignPage} />
 
         <Route path="/ypiresies/social-media" component={SocialMediaPage} />
         <Route path="/en/services/social-media" component={SocialMediaPage} />

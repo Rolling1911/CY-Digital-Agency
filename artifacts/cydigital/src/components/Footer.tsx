@@ -41,10 +41,6 @@ export function Footer() {
 
   const serviceLinks = [
     {
-      label: isGreek ? "Κατασκευή Ιστοσελίδων Λάρνακα" : "Web Design Larnaca",
-      href: getLanguageRoute("webDesignLarnaca", language),
-    },
-    {
       label: isGreek ? "Κατασκευή Ιστοσελίδων" : "Website Development",
       href: getLanguageRoute("websiteDevelopment", language),
     },
@@ -56,6 +52,17 @@ export function Footer() {
     {
       label: isGreek ? "Δημιουργία Περιεχομένου" : "Content Creation",
       href: getLanguageRoute("contentCreation", language),
+    },
+  ];
+
+  const areaLinks = [
+    {
+      label: isGreek ? "Λάρνακα" : "Larnaca",
+      href: getLanguageRoute("webDesignLarnaca", language),
+    },
+    {
+      label: isGreek ? "Λευκωσία" : "Nicosia",
+      href: getLanguageRoute("webDesignNicosia", language),
     },
   ];
 
@@ -123,7 +130,7 @@ export function Footer() {
         </m.div>
 
         <m.div
-          className="grid grid-cols-1 gap-12 py-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_0.85fr_1.1fr_1.1fr] lg:gap-10 lg:py-16"
+          className="grid grid-cols-1 gap-12 py-14 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[1.4fr_0.8fr_1.1fr_0.8fr_1.1fr] lg:gap-8 lg:py-16"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -190,6 +197,23 @@ export function Footer() {
             </h3>
             <nav className="flex flex-col gap-4">
               {serviceLinks.map(({ label, href }) => (
+                <a
+                  key={href}
+                  href={href}
+                  className="w-fit text-sm text-white/65 transition-colors duration-200 hover:text-white"
+                >
+                  {label}
+                </a>
+              ))}
+            </nav>
+          </div>
+
+          <div>
+            <h3 className="mb-6 text-[10px] font-semibold uppercase tracking-[0.22em] text-white/90">
+              {isGreek ? "Περιοχές Εξυπηρέτησης" : "Service Areas"}
+            </h3>
+            <nav className="flex flex-col gap-4">
+              {areaLinks.map(({ label, href }) => (
                 <a
                   key={href}
                   href={href}

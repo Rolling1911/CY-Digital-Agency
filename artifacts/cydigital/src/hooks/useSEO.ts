@@ -80,7 +80,7 @@ export function useSEO({ title, description, path }: SEOOptions) {
         : matchingRoute.el
       : basePath;
 
-    const canonical = `${SITE_URL}${canonicalPath === "/" ? "" : canonicalPath}`;
+    const canonical = `${SITE_URL}${canonicalPath}`;
 
     document.title = title;
 
@@ -209,7 +209,7 @@ export function useSEO({ title, description, path }: SEOOptions) {
     if (englishPath) {
       setLinkTag("alternate", {
         hreflang: "el",
-        href: `${SITE_URL}${greekPath === "/" ? "" : greekPath}`,
+        href: `${SITE_URL}${greekPath}`,
       });
 
       setLinkTag("alternate", {
@@ -219,7 +219,7 @@ export function useSEO({ title, description, path }: SEOOptions) {
 
       setLinkTag("alternate", {
         hreflang: "x-default",
-        href: `${SITE_URL}${greekPath === "/" ? "" : greekPath}`,
+        href: `${SITE_URL}${greekPath}`,
       });
     }
 

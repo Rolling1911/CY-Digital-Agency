@@ -37,6 +37,10 @@ export const languageRoutes = {
     el: "/kataskevi-istoselidon-larnaka",
     en: "/en/web-design-larnaca",
   },
+  webDesignNicosia: {
+    el: "/kataskevi-istoselidon-lefkosia",
+    en: "/en/web-design-nicosia",
+  },
   socialMedia: {
     el: "/ypiresies/social-media",
     en: "/en/services/social-media",

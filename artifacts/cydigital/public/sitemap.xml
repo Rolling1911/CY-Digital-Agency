@@ -104,6 +104,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-larnaka" />
   </url>
   <url>
+    <loc>https://cydigital.agency/kataskevi-istoselidon-lefkosia</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-lefkosia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-nicosia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-lefkosia" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/web-design-nicosia</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-lefkosia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-nicosia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-lefkosia" />
+  </url>
+  <url>
     <loc>https://cydigital.agency/ypiresies/social-media</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/social-media" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/social-media" />

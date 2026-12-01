@@ -16,6 +16,7 @@
 
 - [Website Development](https://cydigital.agency/en/services/website-development): Professional responsive websites, business websites and e-commerce development.
 - [Web Design Larnaca](https://cydigital.agency/en/web-design-larnaca): Website development and local digital solutions for businesses in Larnaca.
+- [Web Design Nicosia](https://cydigital.agency/en/web-design-nicosia): Corporate websites, e-commerce and digital solutions for businesses in Nicosia.
 - [Social Media Management](https://cydigital.agency/en/services/social-media): Social media strategy, management and content.
 - [Graphic Design](https://cydigital.agency/en/services/graphic-design): Visual identity, branding and graphic design.
 - [Content Creation](https://cydigital.agency/en/services/content-creation): Professional digital content for businesses.
@@ -44,6 +45,7 @@
 - [Αρχική Σελίδα](https://cydigital.agency/)
 - [Κατασκευή Ιστοσελίδων Κύπρος](https://cydigital.agency/ypiresies/kataskevi-istoselidas)
 - [Κατασκευή Ιστοσελίδων Λάρνακα](https://cydigital.agency/kataskevi-istoselidon-larnaka)
+- [Κατασκευή Ιστοσελίδων Λευκωσία](https://cydigital.agency/kataskevi-istoselidon-lefkosia): Εταιρικές ιστοσελίδες και ηλεκτρονικά καταστήματα για επιχειρήσεις στη Λευκωσία.
 - [Υπηρεσίες](https://cydigital.agency/ypiresies)
 - [Πακέτα και Τιμές](https://cydigital.agency/paketa)
 - [Επικοινωνία](https://cydigital.agency/epikoinonia)

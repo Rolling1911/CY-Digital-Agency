@@ -139,7 +139,7 @@ export function Packages() {
       <div className="mx-auto max-w-[1440px] px-5 md:px-8 lg:px-12 xl:px-16">
         <div className="mb-12 text-center md:mb-14">
           <m.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
@@ -153,7 +153,7 @@ export function Packages() {
           </m.div>
 
           <m.h2
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.08 }}
@@ -164,7 +164,7 @@ export function Packages() {
           </m.h2>
 
           <m.p
-            initial={{ opacity: 0, y: 14 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.16 }}
@@ -398,7 +398,7 @@ export function Packages() {
         </div>
 
         <m.p
-          initial={{ opacity: 0, y: 10 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.25 }}

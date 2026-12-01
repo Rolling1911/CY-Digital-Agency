@@ -14,7 +14,7 @@ export function TrustBar() {
       <div className="mx-auto max-w-[1440px] px-5 md:px-8 lg:px-12 xl:px-16">
         <div className="grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
           <m.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
@@ -38,7 +38,7 @@ export function TrustBar() {
             {capabilities.map((item, index) => (
               <m.div
                 key={item}
-                initial={{ opacity: 0, y: 14 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}

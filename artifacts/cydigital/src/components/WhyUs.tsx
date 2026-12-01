@@ -80,7 +80,7 @@ export function WhyUs() {
       <div className="container relative z-10 mx-auto px-5 md:px-8">
         <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
           <m.div
-            initial={{ opacity: 0, x: -24 }}
+            initial={false}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
@@ -138,7 +138,7 @@ export function WhyUs() {
               return (
                 <m.div
                   key={reason.number}
-                  initial={{ opacity: 0, y: 22 }}
+                  initial={false}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-30px" }}
                   transition={{ duration: 0.5, delay: index * 0.07 }}

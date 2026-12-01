@@ -76,7 +76,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
         {showHeading && (
           <div className="mb-14 grid items-end gap-6 md:mb-16 md:grid-cols-[1fr_0.65fr]">
             <m.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
@@ -106,7 +106,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
             </m.div>
 
             <m.p
-              initial={{ opacity: 0, y: 18 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.12 }}
@@ -126,7 +126,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
             return (
               <m.div
                 key={service.number}
-                initial={{ opacity: 0, y: 24 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }}
                 transition={{

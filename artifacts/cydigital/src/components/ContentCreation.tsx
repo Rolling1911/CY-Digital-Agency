@@ -30,7 +30,7 @@ export function ContentCreation() {
       <div className="container relative z-10 mx-auto px-5 md:px-8">
         <div className="mb-14 grid gap-8 md:grid-cols-2 md:items-end">
           <m.div
-            initial={{ opacity: 0, y: 24 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
@@ -60,7 +60,7 @@ export function ContentCreation() {
           </m.div>
 
           <m.p
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.12 }}
@@ -77,7 +77,7 @@ export function ContentCreation() {
             return (
               <m.div
                 key={feature.number}
-                initial={{ opacity: 0, y: 24 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}

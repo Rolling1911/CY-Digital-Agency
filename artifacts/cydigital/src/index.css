@@ -974,3 +974,11 @@ img { max-width: 100%; height: auto; }
     display: none;
   }
 }
+
+
+/* Mobile snowfall stability */
+@media (max-width: 1023px) {
+  .snowfall-layer {
+    display: none !important;
+  }
+}

@@ -114,7 +114,7 @@ export function ServiceDetailPage({
         <section className="bg-white py-16 md:py-24">
           <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-start gap-12 px-5 md:px-8 lg:grid-cols-[1fr_0.85fr] lg:gap-20 lg:px-12">
             <m.div
-              initial={{ opacity: 0, y: 24 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
@@ -141,7 +141,7 @@ export function ServiceDetailPage({
             </m.div>
 
             <m.div
-              initial={{ opacity: 0, y: 24 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.12 }}

@@ -93,7 +93,7 @@ export function Footer() {
       <div className="mx-auto max-w-[1440px] px-6 md:px-10 lg:px-16">
         <m.div
           className="relative border-b border-white/10 py-16 md:py-20 lg:py-24"
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
@@ -131,7 +131,7 @@ export function Footer() {
 
         <m.div
           className="grid grid-cols-1 gap-12 py-14 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[1.4fr_0.8fr_1.1fr_0.8fr_1.1fr] lg:gap-8 lg:py-16"
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}

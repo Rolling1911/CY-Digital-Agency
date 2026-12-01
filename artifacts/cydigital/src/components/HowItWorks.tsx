@@ -21,7 +21,7 @@ export function HowItWorks() {
       <div className="mx-auto max-w-[1440px] px-5 md:px-8 lg:px-12 xl:px-16">
         <div className="mb-16 grid items-end gap-6 md:mb-20 md:grid-cols-[1fr_0.65fr]">
           <m.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
@@ -40,7 +40,7 @@ export function HowItWorks() {
           </m.div>
 
           <m.p
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.12 }}
@@ -59,7 +59,7 @@ export function HowItWorks() {
             {steps.map((step, index) => (
               <m.div
                 key={step.num}
-                initial={{ opacity: 0, y: 24 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }}
                 transition={{

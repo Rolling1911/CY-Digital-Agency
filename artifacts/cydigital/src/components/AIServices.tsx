@@ -61,7 +61,7 @@ export function AIServices() {
       <div className="container relative z-10 mx-auto px-5 md:px-8">
         <div className="grid gap-12 lg:grid-cols-[1fr_0.85fr] lg:items-end">
           <m.div
-            initial={{ opacity: 0, y: 24 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
@@ -87,7 +87,7 @@ export function AIServices() {
           </m.div>
 
           <m.p
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.12 }}
@@ -106,7 +106,7 @@ export function AIServices() {
             return (
               <m.div
                 key={service.number}
-                initial={{ opacity: 0, y: 22 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-30px" }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}

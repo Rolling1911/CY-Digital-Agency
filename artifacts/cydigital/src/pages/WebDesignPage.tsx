@@ -277,6 +277,11 @@ export default function WebDesignPage() {
         seoDescription: "Professional website design and development in Cyprus. Custom design, responsive development, speed optimisation and SEO to turn visitors into customers.",
       }}
       relatedServices={[
+        {
+          href: "/kataskevi-istoselidon-larnaka",
+          el: "Κατασκευή Ιστοσελίδων στη Λάρνακα",
+          en: "Web Design in Larnaca",
+        },
         { href: "/ypiresies/social-media", el: "Social Media Management", en: "Social Media Management" },
         { href: "/ypiresies/grafistika", el: "Γραφιστικά & Branding", en: "Graphic Design & Branding" },
         { href: "/ypiresies/dimioyrgia-periekhomenou", el: "Δημιουργία Περιεχομένου", en: "Content Creation" },

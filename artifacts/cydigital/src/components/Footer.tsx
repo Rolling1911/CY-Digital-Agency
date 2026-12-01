@@ -37,6 +37,10 @@ export function Footer() {
 
   const serviceLinks = [
     {
+      label: isGreek ? "Κατασκευή Ιστοσελίδων Λάρνακα" : "Web Design Larnaca",
+      href: getLanguageRoute("webDesignLarnaca", language),
+    },
+    {
       label: isGreek ? "Κατασκευή Ιστοσελίδων" : "Website Development",
       href: getLanguageRoute("websiteDevelopment", language),
     },

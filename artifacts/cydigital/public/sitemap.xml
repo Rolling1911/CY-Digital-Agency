@@ -144,4 +144,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://cydigital.agency/kataskevi-istoselidon-larnaka</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-larnaka" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-larnaca" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-larnaka" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/web-design-larnaca</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-larnaka" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-larnaca" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-larnaka" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

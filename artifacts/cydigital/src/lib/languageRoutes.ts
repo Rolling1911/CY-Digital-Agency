@@ -13,6 +13,10 @@ export const languageRoutes = {
     el: "/ypiresies/kataskevi-istoselidas",
     en: "/en/services/website-development",
   },
+  webDesignLarnaca: {
+    el: "/kataskevi-istoselidon-larnaka",
+    en: "/en/web-design-larnaca",
+  },
   socialMedia: {
     el: "/ypiresies/social-media",
     en: "/en/services/social-media",

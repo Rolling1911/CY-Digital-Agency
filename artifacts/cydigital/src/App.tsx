@@ -12,6 +12,7 @@ import PackagesPage from "@/pages/PackagesPage";
 import AboutPage from "@/pages/AboutPage";
 import ContactPage from "@/pages/ContactPage";
 import WebDesignPage from "@/pages/WebDesignPage";
+import LarnacaWebDesignPage from "@/pages/LarnacaWebDesignPage";
 import SocialMediaPage from "@/pages/SocialMediaPage";
 import GraphicDesignPage from "@/pages/GraphicDesignPage";
 import ContentCreationPage from "@/pages/ContentCreationPage";
@@ -43,6 +44,9 @@ function Router() {
 
         <Route path="/ypiresies/kataskevi-istoselidas" component={WebDesignPage} />
         <Route path="/en/services/website-development" component={WebDesignPage} />
+
+        <Route path="/kataskevi-istoselidon-larnaka" component={LarnacaWebDesignPage} />
+        <Route path="/en/web-design-larnaca" component={LarnacaWebDesignPage} />
 
         <Route path="/ypiresies/social-media" component={SocialMediaPage} />
         <Route path="/en/services/social-media" component={SocialMediaPage} />

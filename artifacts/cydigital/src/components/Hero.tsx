@@ -192,7 +192,7 @@ export function Hero() {
             </div>
 
             {/* Orange graphic block */}
-            <div className="absolute bottom-[2%] right-[1%] flex h-[27%] w-[29%] items-end justify-end overflow-hidden bg-[#FF6633] p-4 text-white">
+            <div className="absolute bottom-[2%] right-[1%] flex h-[27%] w-[29%] items-end justify-end overflow-hidden bg-[#FF6633] p-4 text-[#171717]">
               <span className="text-[clamp(2.5rem,6vw,5rem)] font-extrabold leading-none tracking-[-0.1em]">
                 +
               </span>

@@ -86,7 +86,7 @@ export function WhyUs() {
             transition={{ duration: 0.6 }}
             className="lg:sticky lg:top-32 lg:self-start"
           >
-            <p className="mb-6 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.28em] text-[#FF6633]">
+            <p className="mb-6 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.28em] text-[#B83D12]">
               <span className="h-px w-8 bg-[#FF6633]" />
               {language === "el" ? "ΓΙΑΤΙ CY DIGITAL" : "WHY CY DIGITAL"}
             </p>

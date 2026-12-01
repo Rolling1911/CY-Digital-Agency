@@ -35,7 +35,7 @@ export function ContentCreation() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="mb-5 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.28em] text-[#FF6633]">
+            <p className="mb-5 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.28em] text-[#B83D12]">
               <span className="h-px w-8 bg-[#FF6633]" />
               {language === "el" ? "ΔΗΜΙΟΥΡΓΙΚΗ ΠΑΡΑΓΩΓΗ" : "CREATIVE PRODUCTION"}
             </p>

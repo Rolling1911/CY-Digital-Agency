@@ -124,7 +124,7 @@ export function Footer() {
             </a>
           </div>
 
-          <div className="pointer-events-none absolute bottom-12 right-0 hidden select-none text-[180px] font-semibold leading-none tracking-[-0.1em] text-white/[0.025] xl:block">
+          <div aria-hidden="true" className="pointer-events-none absolute bottom-12 right-0 hidden select-none text-[180px] font-semibold leading-none tracking-[-0.1em] text-white/[0.025] xl:block">
             CY
           </div>
         </m.div>

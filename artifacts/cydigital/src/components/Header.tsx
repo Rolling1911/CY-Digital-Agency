@@ -20,6 +20,10 @@ export function Header() {
       href: `${getLanguageRoute("home", language)}#ai-services`,
     },
     { name: t.nav_why_us, href: getLanguageRoute("about", language) },
+    {
+      name: language === "el" ? "Άρθρα" : "Blog",
+      href: getLanguageRoute("blog", language),
+    },
   ];
 
   useEffect(() => {

@@ -1,163 +1,178 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cydigital.agency/blog</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/blog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/blog" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/blog</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/blog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/blog" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/blog/odigos-kataskevis-istoselidon-kypros</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/blog/odigos-kataskevis-istoselidon-kypros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/blog/web-design-guide-cyprus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/blog/odigos-kataskevis-istoselidon-kypros" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/blog/web-design-guide-cyprus</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/blog/odigos-kataskevis-istoselidon-kypros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/blog/web-design-guide-cyprus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/blog/odigos-kataskevis-istoselidon-kypros" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/blog/epilogi-etaireias-kataskevis-istoselidon</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/blog/epilogi-etaireias-kataskevis-istoselidon" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/blog/choose-web-design-agency-cyprus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/blog/epilogi-etaireias-kataskevis-istoselidon" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/blog/choose-web-design-agency-cyprus</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/blog/epilogi-etaireias-kataskevis-istoselidon" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/blog/choose-web-design-agency-cyprus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/blog/epilogi-etaireias-kataskevis-istoselidon" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/blog/kostos-istoselidas-kypros</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/blog/kostos-istoselidas-kypros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/blog/website-cost-cyprus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/blog/kostos-istoselidas-kypros" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/blog/website-cost-cyprus</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/blog/kostos-istoselidas-kypros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/blog/website-cost-cyprus" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/blog/kostos-istoselidas-kypros" />
+  </url>
   <url>
     <loc>https://cydigital.agency/</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/" />
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://cydigital.agency/en</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/" />
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://cydigital.agency/ypiresies</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies" />
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://cydigital.agency/en/services</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies" />
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://cydigital.agency/ypiresies/kataskevi-istoselidas</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/kataskevi-istoselidas" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/website-development" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/kataskevi-istoselidas" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cydigital.agency/en/services/website-development</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/kataskevi-istoselidas" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/website-development" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/kataskevi-istoselidas" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/ypiresies/social-media</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/social-media" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/social-media" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/social-media" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/en/services/social-media</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/social-media" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/social-media" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/social-media" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/ypiresies/grafistika</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/grafistika" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/graphic-design" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/grafistika" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/en/services/graphic-design</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/grafistika" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/graphic-design" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/grafistika" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/content-creation" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/en/services/content-creation</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/content-creation" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/paketa</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/paketa" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/packages" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/paketa" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/en/packages</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/paketa" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/packages" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/paketa" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/giati-emas</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/giati-emas" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/giati-emas" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/en/about</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/giati-emas" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/giati-emas" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/epikoinonia</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/epikoinonia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/contact" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/epikoinonia" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cydigital.agency/en/contact</loc>
-    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/epikoinonia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/contact" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/epikoinonia" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cydigital.agency/kataskevi-istoselidon-larnaka</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-larnaka" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-larnaca" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-larnaka" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cydigital.agency/en/web-design-larnaca</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-larnaka" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-larnaca" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-larnaka" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cydigital.agency/ypiresies/social-media</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/social-media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/social-media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/social-media" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/services/social-media</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/social-media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/social-media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/social-media" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/ypiresies/grafistika</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/grafistika" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/graphic-design" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/grafistika" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/services/graphic-design</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/grafistika" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/graphic-design" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/grafistika" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/content-creation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/services/content-creation</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/content-creation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/paketa</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/paketa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/packages" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/paketa" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/packages</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/paketa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/packages" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/paketa" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/giati-emas</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/giati-emas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/giati-emas" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/giati-emas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/giati-emas" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/epikoinonia</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/epikoinonia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/epikoinonia" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/epikoinonia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/epikoinonia" />
   </url>
 </urlset>

@@ -16,6 +16,8 @@ import LarnacaWebDesignPage from "@/pages/LarnacaWebDesignPage";
 import SocialMediaPage from "@/pages/SocialMediaPage";
 import GraphicDesignPage from "@/pages/GraphicDesignPage";
 import ContentCreationPage from "@/pages/ContentCreationPage";
+import BlogPage from "@/pages/BlogPage";
+import BlogArticlePage from "@/pages/BlogArticlePage";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -66,6 +68,10 @@ function Router() {
         <Route path="/epikoinonia" component={ContactPage} />
         <Route path="/en/contact" component={ContactPage} />
 
+        <Route path="/blog" component={BlogPage} />
+        <Route path="/en/blog" component={BlogPage} />
+        <Route path="/blog/:slug" component={BlogArticlePage} />
+        <Route path="/en/blog/:slug" component={BlogArticlePage} />
         <Route component={NotFound} />
       </Switch>
     </>

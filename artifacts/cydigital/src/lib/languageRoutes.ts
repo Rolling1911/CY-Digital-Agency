@@ -1,6 +1,29 @@
+import {
+  blogArticles,
+  getBlogArticlePath,
+} from "../content/blogArticles.ts";
+
+const blogLanguageRoutes: Record<
+  `article-${string}`,
+  { el: string; en: string }
+> = Object.fromEntries(
+  blogArticles.map((article) => [
+    `article-${article.id}`,
+    {
+      el: getBlogArticlePath(article, "el"),
+      en: getBlogArticlePath(article, "en"),
+    },
+  ]),
+);
+
 export type SiteLanguage = "el" | "en";
 
 export const languageRoutes = {
+  blog: {
+    el: "/blog",
+    en: "/en/blog",
+  },
+  ...blogLanguageRoutes,
   home: {
     el: "/",
     en: "/en",

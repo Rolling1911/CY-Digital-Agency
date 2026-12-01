@@ -32,6 +32,10 @@ export function Footer() {
     { label: t.nav_services, href: getLanguageRoute("services", language) },
     { label: t.nav_packages, href: getLanguageRoute("packages", language) },
     { label: t.nav_why_us, href: getLanguageRoute("about", language) },
+    {
+      label: isGreek ? "Άρθρα & Γνώσεις" : "Blog & Insights",
+      href: getLanguageRoute("blog", language),
+    },
     { label: t.nav_contact, href: getLanguageRoute("contact", language) },
   ];
 

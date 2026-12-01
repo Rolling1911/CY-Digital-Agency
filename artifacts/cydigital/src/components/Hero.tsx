@@ -42,8 +42,8 @@ export function Hero() {
             <span className="h-[2px] w-8 bg-[#FF6633]" />
             <span className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#3155F5]">
               {isGreek
-                ? "ΑΝΕΞΑΡΤΗΤΟ DIGITAL STUDIO · ΚΥΠΡΟΣ"
-                : "INDEPENDENT DIGITAL STUDIO · CYPRUS"}
+                ? "DIGITAL AGENCY · ΛΑΡΝΑΚΑ · ΚΥΠΡΟΣ"
+                : "DIGITAL AGENCY · LARNACA · CYPRUS"}
             </span>
           </motion.div>
 
@@ -51,27 +51,27 @@ export function Hero() {
             initial={{ opacity: 0, y: 26 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.12 }}
-            className="max-w-[760px] text-[clamp(2.8rem,6.3vw,6.1rem)] font-extrabold leading-[0.99] tracking-[-0.075em]"
+            className="max-w-[760px] text-[clamp(2.5rem,5.2vw,5.4rem)] font-extrabold leading-[0.99] tracking-[-0.075em]"
           >
             {isGreek ? (
               <>
-                Η επόμενη
+                Το digital
                 <br />
-                ψηφιακή σας
+                agency σας στην
                 <br />
                 <span className="relative inline-block text-[#3155F5]">
-                  κίνηση.
+                  Κύπρο.
                   <span className="absolute -bottom-1 left-0 h-[7px] w-[72%] bg-[#FF6633]" />
                 </span>
               </>
             ) : (
               <>
-                Your next
+                Your digital
                 <br />
-                digital
+                agency in
                 <br />
                 <span className="relative inline-block text-[#3155F5]">
-                  move.
+                  Cyprus.
                   <span className="absolute -bottom-1 left-0 h-[7px] w-[72%] bg-[#FF6633]" />
                 </span>
               </>
@@ -85,8 +85,8 @@ export function Hero() {
             className="mt-8 max-w-[510px] text-[15px] leading-[1.85] text-[#171717]/65 md:text-[17px]"
           >
             {isGreek
-              ? "Σχεδιάζουμε και δημιουργούμε ιστοσελίδες, e-commerce, branding και digital εμπειρίες που δίνουν στην επιχείρησή σας ξεκάθαρη ταυτότητα και ουσιαστική παρουσία."
-              : "We design and build websites, e-commerce experiences, branding and digital platforms that give your business a distinctive identity and a stronger online presence."}
+              ? "Με έδρα τη Λάρνακα, εξυπηρετούμε επιχειρήσεις σε όλη την Κύπρο. Εξειδικευόμαστε στην κατασκευή ιστοσελίδων, τη δημιουργία e-shop, το SEO, τη διαχείριση social media, το branding και τις λύσεις τεχνητής νοημοσύνης."
+              : "Based in Larnaca and serving businesses across Cyprus, we specialise in professional website design, e-commerce development, SEO, social media management, branding and AI-powered business solutions."}
           </motion.p>
 
           <motion.div

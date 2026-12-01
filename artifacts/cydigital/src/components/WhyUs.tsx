@@ -53,11 +53,11 @@ export function WhyUs() {
     {
       icon: Globe2,
       number: "05",
-      title: language === "el" ? "Κύπρος και εξωτερικό" : "Cyprus and beyond",
+      title: language === "el" ? "Γνώση της κυπριακής αγοράς" : "Local expertise in Cyprus",
       desc:
         language === "el"
-          ? "Συνδυάζουμε κατανόηση της τοπικής αγοράς με σχεδιασμό για επιχειρήσεις που θέλουν να απευθυνθούν διεθνώς."
-          : "We combine an understanding of the local market with a perspective for businesses looking to reach international audiences.",
+          ? "Με έδρα τη Λάρνακα, υποστηρίζουμε επιχειρήσεις σε όλη την Κύπρο με γνώση της τοπικής αγοράς και επικοινωνία στα ελληνικά και στα αγγλικά."
+          : "Based in Larnaca, we support businesses across Cyprus with local market understanding and communication in both Greek and English.",
     },
     {
       icon: Handshake,

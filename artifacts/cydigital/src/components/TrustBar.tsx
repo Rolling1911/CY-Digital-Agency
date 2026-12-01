@@ -6,8 +6,8 @@ export function TrustBar() {
   const isGreek = language === "el";
 
   const capabilities = isGreek
-    ? ["Στρατηγική", "Design", "Ανάπτυξη", "Digital Growth"]
-    : ["Strategy", "Design", "Development", "Digital Growth"];
+    ? ["Ιστοσελίδες", "SEO", "Branding", "Digital Marketing"]
+    : ["Web Design", "SEO", "Branding", "Digital Marketing"];
 
   return (
     <section className="relative overflow-hidden border-y border-[#171717]/10 bg-white py-10 md:py-14">

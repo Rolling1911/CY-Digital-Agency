@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { Link } from "wouter";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { getLanguageRoute } from "@/lib/languageRoutes";
 
 export function Services({ showHeading = true }: { showHeading?: boolean }) {
   const { t, language } = useLanguage();
@@ -21,7 +22,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
       icon: MonitorSmartphone,
       title: t.service_web_title,
       description: t.service_web_desc,
-      href: "/ypiresies/kataskevi-istoselidas",
+      href: getLanguageRoute("websiteDevelopment", language),
       color: "#3155F5",
     },
     {
@@ -29,7 +30,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
       icon: Share2,
       title: t.service_social_title,
       description: t.service_social_desc,
-      href: "/ypiresies/social-media",
+      href: getLanguageRoute("socialMedia", language),
       color: "#FF6633",
     },
     {
@@ -37,7 +38,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
       icon: Palette,
       title: t.service_graphics_title,
       description: t.service_graphics_desc,
-      href: "/ypiresies/grafistika",
+      href: getLanguageRoute("graphicDesign", language),
       color: "#3155F5",
     },
     {
@@ -45,7 +46,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
       icon: PenTool,
       title: t.service_logo_title,
       description: t.service_logo_desc,
-      href: "/ypiresies/grafistika",
+      href: getLanguageRoute("graphicDesign", language),
       color: "#FF6633",
     },
     {
@@ -53,7 +54,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
       icon: MapPin,
       title: t.service_google_title,
       description: t.service_google_desc,
-      href: "/epikoinonia",
+      href: getLanguageRoute("contact", language),
       color: "#3155F5",
     },
     {
@@ -61,7 +62,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
       icon: Target,
       title: t.service_ads_title,
       description: t.service_ads_desc,
-      href: "/epikoinonia",
+      href: getLanguageRoute("contact", language),
       color: "#FF6633",
     },
   ];
@@ -90,15 +91,15 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
               <h2 className="max-w-[700px] text-[clamp(2.4rem,5vw,4.8rem)] font-extrabold leading-[1.02] tracking-[-0.07em] text-[#171717]">
                 {isGreek ? (
                   <>
-                    Όλα όσα χρειάζεται
+                    Ψηφιακές λύσεις
                     <br />
-                    η επιχείρησή σας.
+                    για επιχειρήσεις.
                   </>
                 ) : (
                   <>
-                    Everything your
+                    Digital services
                     <br />
-                    business needs.
+                    for your business.
                   </>
                 )}
               </h2>
@@ -112,8 +113,8 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
               className="max-w-[430px] pb-1 text-[14px] leading-[1.9] text-[#171717]/60 md:justify-self-end md:text-[15px]"
             >
               {isGreek
-                ? "Συνδυάζουμε στρατηγική, δημιουργικότητα και τεχνολογία για να χτίσουμε μια ολοκληρωμένη ψηφιακή παρουσία για την επιχείρησή σας."
-                : "We combine strategy, creativity and technology to build a complete digital presence for your business."}
+                ? "Από την κατασκευή ιστοσελίδων και τη διαχείριση social media μέχρι το branding και την ψηφιακή διαφήμιση, βοηθάμε επιχειρήσεις σε όλη την Κύπρο να αναπτύξουν την online παρουσία τους."
+                : "From website development and social media management to branding and digital advertising, we help businesses across Cyprus build a professional online presence."}
             </motion.p>
           </div>
         )}

@@ -7,7 +7,6 @@ import { HowItWorks } from "@/components/HowItWorks";
 import { Packages } from "@/components/Packages";
 import { ContentCreation } from "@/components/ContentCreation";
 import { WhyUs } from "@/components/WhyUs";
-import { Testimonials } from "@/components/Testimonials";
 import { StrongCta } from "@/components/StrongCta";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
@@ -36,12 +35,12 @@ export default function Home() {
   useSEO({
     title:
       language === "en"
-        ? "CYDigital | Premium Digital Agency in Cyprus"
-        : "CYDigital | Premium Digital Agency Κύπρος",
+        ? "Digital Agency Cyprus – Web Design & Marketing | CYDigital"
+        : "Digital Agency Κύπρος – Κατασκευή Ιστοσελίδων | CYDigital",
     description:
       language === "en"
-        ? "Professional websites, social media management, graphic design and digital strategy for businesses ready to stand out in Cyprus."
-        : "Premium ιστοσελίδες, social media management, γραφιστικά και digital στρατηγική για επιχειρήσεις που θέλουν να ξεχωρίσουν στην Κύπρο.",
+        ? "Digital agency in Larnaca, serving Cyprus with professional web design, e-commerce development, SEO, social media management and branding."
+        : "Digital agency στη Λάρνακα με υπηρεσίες σε όλη την Κύπρο: κατασκευή ιστοσελίδων, e-shop, SEO, social media και branding.",
     path: "/",
   });
 
@@ -57,7 +56,7 @@ export default function Home() {
         <ContentCreation />
         <AIServices />
         <WhyUs />
-        <Testimonials />
+        {/* Testimonials temporarily hidden pending verified reviews. */}
         <StrongCta />
         <Contact />
       </main>

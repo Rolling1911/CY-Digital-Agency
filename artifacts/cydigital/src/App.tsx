@@ -1,26 +1,25 @@
 import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
-import { useEffect } from "react";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { Toaster } from "@/components/ui/toaster";
+import { lazy, Suspense, useEffect } from "react";
+import { LazyMotion, domAnimation } from "framer-motion";
+
 import Snowfall from "@/components/Snowfall";
-import { TooltipProvider } from "@/components/ui/tooltip";
+
 import { LanguageProvider, useLanguage } from "@/contexts/LanguageContext";
 import { getPathLanguage } from "@/lib/languageRoutes";
 import Home from "@/pages/Home";
-import ServicesPage from "@/pages/ServicesPage";
-import PackagesPage from "@/pages/PackagesPage";
-import AboutPage from "@/pages/AboutPage";
-import ContactPage from "@/pages/ContactPage";
-import WebDesignPage from "@/pages/WebDesignPage";
-import LarnacaWebDesignPage from "@/pages/LarnacaWebDesignPage";
-import SocialMediaPage from "@/pages/SocialMediaPage";
-import GraphicDesignPage from "@/pages/GraphicDesignPage";
-import ContentCreationPage from "@/pages/ContentCreationPage";
-import BlogPage from "@/pages/BlogPage";
-import BlogArticlePage from "@/pages/BlogArticlePage";
+const ServicesPage = lazy(() => import("@/pages/ServicesPage"));
+const PackagesPage = lazy(() => import("@/pages/PackagesPage"));
+const AboutPage = lazy(() => import("@/pages/AboutPage"));
+const ContactPage = lazy(() => import("@/pages/ContactPage"));
+const WebDesignPage = lazy(() => import("@/pages/WebDesignPage"));
+const LarnacaWebDesignPage = lazy(() => import("@/pages/LarnacaWebDesignPage"));
+const SocialMediaPage = lazy(() => import("@/pages/SocialMediaPage"));
+const GraphicDesignPage = lazy(() => import("@/pages/GraphicDesignPage"));
+const ContentCreationPage = lazy(() => import("@/pages/ContentCreationPage"));
+const BlogPage = lazy(() => import("@/pages/BlogPage"));
+const BlogArticlePage = lazy(() => import("@/pages/BlogArticlePage"));
 import NotFound from "@/pages/not-found";
 
-const queryClient = new QueryClient();
 
 function LanguageRouteSync() {
   const [location] = useLocation();
@@ -37,7 +36,19 @@ function Router() {
   return (
     <>
       <LanguageRouteSync />
-      <Switch>
+      <Suspense
+        fallback={
+          <div
+            data-route-loading="true"
+            role="status"
+            aria-label="Loading"
+            className="flex min-h-screen items-center justify-center bg-[#F7F5EF]"
+          >
+            <div className="h-8 w-8 animate-spin rounded-full border-2 border-[#3155F5]/20 border-t-[#3155F5]" />
+          </div>
+        }
+      >
+        <Switch>
         <Route path="/" component={Home} />
         <Route path="/en" component={Home} />
 
@@ -74,6 +85,7 @@ function Router() {
         <Route path="/en/blog/:slug" component={BlogArticlePage} />
         <Route component={NotFound} />
       </Switch>
+      </Suspense>
     </>
   );
 }
@@ -81,15 +93,15 @@ function Router() {
 function App() {
   return (
     <LanguageProvider>
+      <LazyMotion features={domAnimation} strict>
       <Snowfall />
-      <QueryClientProvider client={queryClient}>
-        <TooltipProvider>
+
           <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
             <Router />
           </WouterRouter>
-          <Toaster />
-        </TooltipProvider>
-      </QueryClientProvider>
+
+
+      </LazyMotion>
     </LanguageProvider>
   );
 }

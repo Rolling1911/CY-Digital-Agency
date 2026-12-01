@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Camera, Video, Clapperboard, Film, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -29,7 +29,7 @@ export function ContentCreation() {
 
       <div className="container relative z-10 mx-auto px-5 md:px-8">
         <div className="mb-14 grid gap-8 md:grid-cols-2 md:items-end">
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -57,9 +57,9 @@ export function ContentCreation() {
                 </>
               )}
             </h2>
-          </motion.div>
+          </m.div>
 
-          <motion.p
+          <m.p
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -67,7 +67,7 @@ export function ContentCreation() {
             className="max-w-lg text-base leading-8 text-[#171717]/65 md:justify-self-end md:text-lg"
           >
             {t.content_subtitle}
-          </motion.p>
+          </m.p>
         </div>
 
         <div className="mb-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -75,7 +75,7 @@ export function ContentCreation() {
             const Icon = feature.icon;
 
             return (
-              <motion.div
+              <m.div
                 key={feature.number}
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -88,7 +88,7 @@ export function ContentCreation() {
                     <Icon size={21} strokeWidth={1.6} />
                   </div>
 
-                  <span className="text-xs font-medium tracking-widest text-[#171717]/30">
+                  <span className="text-xs font-medium tracking-widest text-[#171717]/70">
                     / {feature.number}
                   </span>
                 </div>
@@ -97,10 +97,10 @@ export function ContentCreation() {
                   {feature.title}
                 </h3>
 
-                <p className="text-sm leading-7 text-[#171717]/60">
+                <p className="text-sm leading-7 text-[#171717]/70">
                   {feature.desc}
                 </p>
-              </motion.div>
+              </m.div>
             );
           })}
         </div>
@@ -111,7 +111,7 @@ export function ContentCreation() {
               {t.content_cta_question}
             </h3>
 
-            <p className="text-sm text-[#171717]/55">
+            <p className="text-sm text-[#171717]/70">
               {language === "el"
                 ? "Ας δημιουργήσουμε κάτι που αξίζει να προσέξουν."
                 : "Let's create something worth paying attention to."}

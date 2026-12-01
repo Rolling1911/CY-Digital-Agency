@@ -12,11 +12,11 @@ export default function PackagesPage() {
 
   useSEO({
     title: isEnglish
-      ? "Packages & Pricing | CYDigital Cyprus"
-      : "Πακέτα & Τιμές | CYDigital Κύπρος",
+      ? "Website Packages & Pricing Cyprus | CYDigital"
+      : "Πακέτα & Τιμές Ιστοσελίδων Κύπρος | CYDigital",
     description: isEnglish
-      ? "Explore CYDigital digital service packages. Compare Launch, Growth and Scale and find the right solution for your business in Cyprus."
-      : "Δείτε τα πακέτα ψηφιακών υπηρεσιών της CYDigital. Launch, Growth και Scale — βρείτε τη λύση που ταιριάζει στην επιχείρησή σας στην Κύπρο.",
+      ? "Compare professional website packages in Cyprus from €390. Explore business websites, e-commerce and custom web development solutions by CYDigital."
+      : "Δείτε πακέτα κατασκευής ιστοσελίδων στην Κύπρο από €390. Επαγγελματικές ιστοσελίδες, e-shop και εξατομικευμένες λύσεις από τη CYDigital.",
     path: "/paketa",
   });
 

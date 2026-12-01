@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Link } from "wouter";
 import { Dumbbell, ArrowLeft, ChevronRight, Play, Zap, Smartphone, Star } from "lucide-react";
 import { Header } from "@/components/Header";
@@ -64,7 +64,7 @@ export default function ConceptsGymsPage() {
           <div className="container mx-auto px-4 md:px-6 pt-10 pb-14 relative">
 
             {/* Breadcrumb */}
-            <motion.div
+            <m.div
               initial={{ opacity: 0, x: -10 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.4 }}
@@ -75,35 +75,35 @@ export default function ConceptsGymsPage() {
               </Link>
               <ChevronRight size={12} color="rgba(255,255,255,0.2)" />
               <span style={{ fontFamily: FONT, fontSize: "12px", color: "rgba(255,255,255,0.55)" }}>Gyms & Fitness</span>
-            </motion.div>
+            </m.div>
 
             <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8">
               <div>
-                <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.1 }}
+                <m.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.1 }}
                   style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "16px" }}>
                   <div style={{ width: "38px", height: "38px", borderRadius: "10px", background: "rgba(76,175,125,0.1)", border: "1px solid rgba(76,175,125,0.25)", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <Dumbbell size={17} color="#4CAF7D" strokeWidth={1.5} />
                   </div>
                   <span style={{ fontFamily: FONT, fontSize: "10px", letterSpacing: "3.5px", color: "#4CAF7D", textTransform: "uppercase" }}>Gyms & Fitness Concepts</span>
-                </motion.div>
+                </m.div>
 
-                <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.15 }}
+                <m.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.15 }}
                   style={{ fontFamily: FONT, fontSize: "clamp(2rem, 4.5vw, 3.2rem)", fontWeight: 700, color: "#fff", lineHeight: 1.15, marginBottom: "14px" }}>
                   Gym & Fitness Website Concepts
-                </motion.h1>
-                <motion.div initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ duration: 0.5, delay: 0.3 }} style={{ width: "60px", height: "1px", background: "linear-gradient(to right, #D4AF37, transparent)", marginBottom: "14px", transformOrigin: "left" }} />
-                <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5, delay: 0.35 }}
+                </m.h1>
+                <m.div initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ duration: 0.5, delay: 0.3 }} style={{ width: "60px", height: "1px", background: "linear-gradient(to right, #D4AF37, transparent)", marginBottom: "14px", transformOrigin: "left" }} />
+                <m.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5, delay: 0.35 }}
                   style={{ fontFamily: FONT, fontStyle: "italic", color: "rgba(255,255,255,0.5)", fontSize: "15px", maxWidth: "500px", lineHeight: 1.75 }}>
                   Τρία διαφορετικά design directions: elite strength, luxury wellness και high-energy performance, για σύγχρονα γυμναστήρια.
-                </motion.p>
+                </m.p>
               </div>
 
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5, delay: 0.4 }} style={{ flexShrink: 0 }}>
+              <m.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5, delay: 0.4 }} style={{ flexShrink: 0 }}>
                 <a href="/epikoinonia" style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "#D4AF37", color: "#000", fontFamily: FONT, fontWeight: 700, fontSize: "11px", letterSpacing: "2px", textTransform: "uppercase", padding: "14px 28px", textDecoration: "none", borderRadius: "4px", whiteSpace: "nowrap" }}
                   className="hover:shadow-[0_0_20px_rgba(212,175,55,0.35)] hover:bg-[#C9A832] transition-all duration-300">
                   Θέλω το δικό μου site
                 </a>
-              </motion.div>
+              </m.div>
             </div>
           </div>
         </section>
@@ -142,7 +142,7 @@ function GymRow({ gym, index }: { gym: typeof gyms[0]; index: number }) {
   const flip = index % 2 !== 0;
 
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
@@ -232,6 +232,6 @@ function GymRow({ gym, index }: { gym: typeof gyms[0]; index: number }) {
           </div>
         </div>
       </div>
-    </motion.div>
+    </m.div>
   );
 }

@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import {
   Bot,
   MessageCircle,
@@ -60,7 +60,7 @@ export function AIServices() {
 
       <div className="container relative z-10 mx-auto px-5 md:px-8">
         <div className="grid gap-12 lg:grid-cols-[1fr_0.85fr] lg:items-end">
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -84,19 +84,19 @@ export function AIServices() {
                 </>
               )}
             </h2>
-          </motion.div>
+          </m.div>
 
-          <motion.p
+          <m.p
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.12 }}
-            className="max-w-xl text-base leading-8 text-[#171717]/60 md:text-lg"
+            className="max-w-xl text-base leading-8 text-[#171717]/70 md:text-lg"
           >
             {language === "el"
               ? "Σχεδιάζουμε πρακτικές λύσεις τεχνητής νοημοσύνης και αυτοματισμού που προσαρμόζονται στις πραγματικές ανάγκες της επιχείρησής σας."
               : "We design practical AI and automation solutions tailored to the real needs of your business."}
-          </motion.p>
+          </m.p>
         </div>
 
         <div className="mt-16 grid gap-px border border-[#171717]/10 bg-[#171717]/10 sm:grid-cols-2">
@@ -104,7 +104,7 @@ export function AIServices() {
             const Icon = service.icon;
 
             return (
-              <motion.div
+              <m.div
                 key={service.number}
                 initial={{ opacity: 0, y: 22 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -117,7 +117,7 @@ export function AIServices() {
                     <Icon size={22} strokeWidth={1.6} />
                   </div>
 
-                  <span className="text-xs font-medium tracking-widest text-[#171717]/30">
+                  <span className="text-xs font-medium tracking-widest text-[#171717]/70">
                     / {service.number}
                   </span>
                 </div>
@@ -126,10 +126,10 @@ export function AIServices() {
                   {service.title}
                 </h3>
 
-                <p className="max-w-md text-sm leading-7 text-[#171717]/55">
+                <p className="max-w-md text-sm leading-7 text-[#171717]/70">
                   {service.description}
                 </p>
-              </motion.div>
+              </m.div>
             );
           })}
         </div>
@@ -141,7 +141,7 @@ export function AIServices() {
                 ? "Δεν χρειάζεστε περισσότερα εργαλεία. Χρειάζεστε τη σωστή λύση."
                 : "You don't need more tools. You need the right solution."}
             </p>
-            <p className="text-sm text-[#171717]/50">
+            <p className="text-sm text-[#171717]/70">
               {language === "el"
                 ? "Ας συζητήσουμε τι μπορεί πραγματικά να αυτοματοποιηθεί."
                 : "Let's discuss what can genuinely be automated."}

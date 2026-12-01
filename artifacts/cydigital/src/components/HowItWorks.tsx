@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -20,7 +20,7 @@ export function HowItWorks() {
     >
       <div className="mx-auto max-w-[1440px] px-5 md:px-8 lg:px-12 xl:px-16">
         <div className="mb-16 grid items-end gap-6 md:mb-20 md:grid-cols-[1fr_0.65fr]">
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -37,19 +37,19 @@ export function HowItWorks() {
               {t.how_heading_1}{" "}
               <span className="text-[#3155F5]">{t.how_heading_2}</span>
             </h2>
-          </motion.div>
+          </m.div>
 
-          <motion.p
+          <m.p
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.12 }}
-            className="max-w-[420px] pb-1 text-[14px] leading-[1.9] text-[#171717]/60 md:justify-self-end md:text-[15px]"
+            className="max-w-[420px] pb-1 text-[14px] leading-[1.9] text-[#171717]/70 md:justify-self-end md:text-[15px]"
           >
             {isGreek
               ? "Μια ξεκάθαρη διαδικασία, από την πρώτη συζήτηση μέχρι την ολοκλήρωση του έργου σας."
               : "A clear, collaborative process, from the first conversation to the delivery of your project."}
-          </motion.p>
+          </m.p>
         </div>
 
         <div className="relative">
@@ -57,7 +57,7 @@ export function HowItWorks() {
 
           <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 md:grid-cols-4 md:gap-6">
             {steps.map((step, index) => (
-              <motion.div
+              <m.div
                 key={step.num}
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -84,7 +84,7 @@ export function HowItWorks() {
                     <ArrowRight
                       size={17}
                       strokeWidth={1.4}
-                      className="text-[#171717]/25 md:hidden"
+                      className="text-[#171717]/70 md:hidden"
                     />
                   )}
                 </div>
@@ -95,10 +95,10 @@ export function HowItWorks() {
                   {step.title}
                 </h3>
 
-                <p className="max-w-[290px] text-[13px] leading-[1.85] text-[#171717]/55">
+                <p className="max-w-[290px] text-[13px] leading-[1.85] text-[#171717]/70">
                   {step.desc}
                 </p>
-              </motion.div>
+              </m.div>
             ))}
           </div>
         </div>

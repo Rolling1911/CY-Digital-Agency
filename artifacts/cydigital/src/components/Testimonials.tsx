@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Quote } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -44,7 +44,7 @@ export function Testimonials() {
               {language === "el" ? "ΤΙ ΛΕΝΕ ΟΙ ΠΕΛΑΤΕΣ ΜΑΣ" : "WHAT CLIENTS SAY"}
             </span>
 
-            <motion.h2
+            <m.h2
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -53,7 +53,7 @@ export function Testimonials() {
             >
               {t.testimonials_heading}
               <span className="text-[#3155F5]">.</span>
-            </motion.h2>
+            </m.h2>
           </div>
 
           <p className="max-w-md text-sm leading-7 text-[#171717]/65 md:justify-self-end">
@@ -65,7 +65,7 @@ export function Testimonials() {
 
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           {testimonials.map((item, index) => (
-            <motion.article
+            <m.article
               key={item.name}
               initial={{ opacity: 0, y: 28 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -111,7 +111,7 @@ export function Testimonials() {
               >
                 {item.result}
               </div>
-            </motion.article>
+            </m.article>
           ))}
         </div>
       </div>

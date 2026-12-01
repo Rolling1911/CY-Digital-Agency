@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export function TrustBar() {
@@ -13,7 +13,7 @@ export function TrustBar() {
     <section className="relative overflow-hidden border-y border-[#171717]/10 bg-white py-10 md:py-14">
       <div className="mx-auto max-w-[1440px] px-5 md:px-8 lg:px-12 xl:px-16">
         <div className="grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -32,11 +32,11 @@ export function TrustBar() {
                 ? "Από την πρώτη ιδέα μέχρι την ψηφιακή παρουσία."
                 : "From the first idea to your digital presence."}
             </h2>
-          </motion.div>
+          </m.div>
 
           <div className="grid grid-cols-2 gap-x-5 gap-y-6 md:grid-cols-4 md:gap-5">
             {capabilities.map((item, index) => (
-              <motion.div
+              <m.div
                 key={item}
                 initial={{ opacity: 0, y: 14 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -50,7 +50,7 @@ export function TrustBar() {
                 <span className="block text-[13px] font-bold tracking-[-0.02em] text-[#171717] transition-colors duration-200 group-hover:text-[#3155F5] md:text-[14px]">
                   {item}
                 </span>
-              </motion.div>
+              </m.div>
             ))}
           </div>
         </div>

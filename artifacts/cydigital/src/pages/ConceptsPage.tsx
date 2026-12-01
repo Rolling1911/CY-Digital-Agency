@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Link } from "wouter";
 import { Scissors, Utensils, Dumbbell, Sparkles, Coffee, Car, Building2, ArrowRight, ExternalLink } from "lucide-react";
 import { Header } from "@/components/Header";
@@ -105,36 +105,36 @@ export default function ConceptsPage() {
             <div style={{ position: "absolute", top: "60px", left: "50%", transform: "translateX(-50%)", width: "600px", height: "600px", background: "radial-gradient(circle, rgba(212,175,55,0.06) 0%, transparent 70%)", borderRadius: "50%" }} />
           </div>
           <div className="container mx-auto px-4 md:px-6 pt-14 pb-16 text-center relative">
-            <motion.p
+            <m.p
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
               style={{ fontFamily: FONT, fontSize: "11px", letterSpacing: "3px", color: "#D4AF37", textTransform: "uppercase", marginBottom: "20px" }}
             >
               CYDigital Agency
-            </motion.p>
-            <motion.h1
+            </m.p>
+            <m.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
               style={{ fontFamily: FONT, fontSize: "clamp(2.2rem, 5vw, 3.8rem)", fontWeight: 700, color: "#ffffff", lineHeight: 1.15, marginBottom: "20px" }}
             >
               Live Previews
-            </motion.h1>
-            <motion.div
+            </m.h1>
+            <m.div
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{ duration: 0.6, delay: 0.3 }}
               style={{ width: "80px", height: "1px", background: "linear-gradient(to right, transparent, #D4AF37, transparent)", margin: "0 auto 20px" }}
             />
-            <motion.p
+            <m.p
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
               style={{ fontFamily: FONT, fontSize: "1.05rem", color: "rgba(255,255,255,0.55)", maxWidth: "520px", margin: "0 auto", lineHeight: 1.8, fontStyle: "italic" }}
             >
               Live demos of real websites built for modern businesses in Cyprus.
-            </motion.p>
+            </m.p>
           </div>
         </section>
 
@@ -143,7 +143,7 @@ export default function ConceptsPage() {
           <div className="container mx-auto px-4 md:px-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 max-w-7xl mx-auto">
               {categories.map((cat, i) => (
-                <motion.div
+                <m.div
                   key={cat.id}
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -159,12 +159,12 @@ export default function ConceptsPage() {
                       <CategoryCard cat={cat} comingSoon />
                     </div>
                   )}
-                </motion.div>
+                </m.div>
               ))}
             </div>
 
             {/* Bottom note */}
-            <motion.div
+            <m.div
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
@@ -179,7 +179,7 @@ export default function ConceptsPage() {
                   </Link>
                 </p>
               </div>
-            </motion.div>
+            </m.div>
           </div>
         </section>
 
@@ -211,7 +211,7 @@ export default function ConceptsPage() {
 
 function CategoryCard({ cat, comingSoon }: { cat: typeof categories[0]; comingSoon?: boolean }) {
   return (
-    <motion.div
+    <m.div
       whileHover={!comingSoon ? { y: -6, borderColor: "rgba(212,175,55,0.45)" } : {}}
       style={{
         background: cat.gradient,
@@ -264,6 +264,6 @@ function CategoryCard({ cat, comingSoon }: { cat: typeof categories[0]; comingSo
           </div>
         )}
       </div>
-    </motion.div>
+    </m.div>
   );
 }

@@ -72,9 +72,9 @@ export function Header() {
       className="inline-flex items-center gap-1 rounded-full border border-[#171717]/15 px-3 py-2 text-[11px] font-bold tracking-wider text-[#171717] transition-colors hover:border-[#3155F5] hover:text-[#3155F5]"
       data-testid="button-language-switch"
     >
-      <span className={language === "el" ? "text-[#3155F5]" : "text-[#171717]/45"}>EL</span>
-      <span className="text-[#171717]/25">/</span>
-      <span className={language === "en" ? "text-[#3155F5]" : "text-[#171717]/45"}>EN</span>
+      <span className={language === "el" ? "text-[#3155F5]" : "text-[#171717]/70"}>EL</span>
+      <span className="text-[#171717]/70">/</span>
+      <span className={language === "en" ? "text-[#3155F5]" : "text-[#171717]/70"}>EN</span>
     </button>
   );
 
@@ -94,7 +94,9 @@ export function Header() {
           onClick={() => window.scrollTo({ top: 0, behavior: "instant" })}
         >
           <img
-            src="/images/logo-agency-transparent.png"
+            src="/images/logo-agency-transparent.webp"
+            width={700}
+            height={234}
             alt="CYDigital"
             className="header-logo h-auto w-[155px] object-contain transition-transform duration-300 group-hover:scale-[1.03] md:w-[175px]"
           />

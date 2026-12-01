@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -33,10 +33,7 @@ export function Hero() {
       <div className="relative mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-12 px-5 pb-16 md:px-8 lg:grid-cols-[1.04fr_0.96fr] lg:gap-8 lg:px-12 xl:px-16">
         {/* LEFT: MESSAGE */}
         <div className="relative z-10 max-w-[720px]">
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+          <div
             className="mb-8 flex items-center gap-3"
           >
             <span className="h-[2px] w-8 bg-[#FF6633]" />
@@ -45,12 +42,9 @@ export function Hero() {
                 ? "DIGITAL AGENCY · ΛΑΡΝΑΚΑ · ΚΥΠΡΟΣ"
                 : "DIGITAL AGENCY · LARNACA · CYPRUS"}
             </span>
-          </motion.div>
+          </div>
 
-          <motion.h1
-            initial={{ opacity: 0, y: 26 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.12 }}
+          <h1
             className="max-w-[760px] text-[clamp(2.5rem,5.2vw,5.4rem)] font-extrabold leading-[0.99] tracking-[-0.075em]"
           >
             {isGreek ? (
@@ -76,23 +70,17 @@ export function Hero() {
                 </span>
               </>
             )}
-          </motion.h1>
+          </h1>
 
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.3 }}
+          <p
             className="mt-8 max-w-[510px] text-[15px] leading-[1.85] text-[#171717]/65 md:text-[17px]"
           >
             {isGreek
               ? "Με έδρα τη Λάρνακα, εξυπηρετούμε επιχειρήσεις σε όλη την Κύπρο. Εξειδικευόμαστε στην κατασκευή ιστοσελίδων, τη δημιουργία e-shop, το SEO, τη διαχείριση social media, το branding και τις λύσεις τεχνητής νοημοσύνης."
               : "Based in Larnaca and serving businesses across Cyprus, we specialise in professional website design, e-commerce development, SEO, social media management, branding and AI-powered business solutions."}
-          </motion.p>
+          </p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.45 }}
+          <div
             className="mt-9 flex flex-wrap items-center gap-3"
           >
             <button
@@ -104,27 +92,24 @@ export function Hero() {
               {isGreek ? "Ας μιλήσουμε" : "Let's talk"}
               <ArrowUpRight size={17} />
             </button>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.65 }}
+          <div
             className="mt-14 flex flex-wrap items-center gap-x-7 gap-y-3 border-t border-[#171717]/15 pt-5"
           >
             {["STRATEGY", "DESIGN", "DEVELOPMENT", "GROWTH"].map((item) => (
               <span
                 key={item}
-                className="text-[9px] font-bold tracking-[0.17em] text-[#171717]/45"
+                className="text-[9px] font-bold tracking-[0.17em] text-[#171717]/70"
               >
                 {item}
               </span>
             ))}
-          </motion.div>
+          </div>
         </div>
 
         {/* RIGHT: ORIGINAL BRAND COMPOSITION */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, scale: 0.96, x: 24 }}
           animate={{ opacity: 1, scale: 1, x: 0 }}
           transition={{ duration: 1, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
@@ -219,20 +204,20 @@ export function Hero() {
             </div>
 
             {/* Small caption */}
-            <div className="absolute -bottom-1 left-[9%] text-[9px] font-bold uppercase tracking-[0.18em] text-[#171717]/45">
+            <div className="absolute -bottom-1 left-[9%] text-[9px] font-bold uppercase tracking-[0.18em] text-[#171717]/70">
               {isGreek ? "ΣΤΡΑΤΗΓΙΚΗ · ΔΗΜΙΟΥΡΓΙΑ · ΕΞΕΛΙΞΗ" : "STRATEGY · CREATIVITY · PROGRESS"}
             </div>
           </div>
-        </motion.div>
+        </m.div>
       </div>
 
       {/* Bottom brand line */}
       <div className="relative border-t border-[#171717]/10">
         <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-5 py-5 md:px-8 lg:px-12 xl:px-16">
-          <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#171717]/45">
+          <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#171717]/70">
             CY DIGITAL AGENCY
           </span>
-          <span className="text-right text-[9px] font-bold uppercase tracking-[0.16em] text-[#171717]/45">
+          <span className="text-right text-[9px] font-bold uppercase tracking-[0.16em] text-[#171717]/70">
             {isGreek ? "ΚΥΠΡΟΣ · ΠΑΓΚΟΣΜΙΑ ΠΡΟΣΕΓΓΙΣΗ" : "CYPRUS · GLOBAL PERSPECTIVE"}
           </span>
         </div>

@@ -47,7 +47,7 @@ try {
 
   for (const route of routes) {
     const requestPath = route.path === "/" ? "/" : `${route.path}/`;
-    const url = BASE_URL + requestPath;
+    const url = BASE_URL + requestPath + "?__prerender=1";
 
     try {
       const response = await page.goto(url, {
@@ -62,6 +62,9 @@ try {
       await page.waitForFunction(
         (language) =>
           document.documentElement.lang === language &&
+          !document.querySelector("[data-route-loading]") &&
+          !document.querySelector("[data-contact-loading]") &&
+          document.querySelector("#root h1")?.textContent.trim().length > 0 &&
           document.querySelector("#root")?.innerText.trim().length > 100,
         route.language,
         { timeout: 15000 },

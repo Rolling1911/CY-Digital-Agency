@@ -1,17 +1,14 @@
-import {
-  blogArticles,
-  getBlogArticlePath,
-} from "../content/blogArticles.ts";
+import { blogMetadata } from "../content/blogMetadata.ts";
 
 const blogLanguageRoutes: Record<
   `article-${string}`,
   { el: string; en: string }
 > = Object.fromEntries(
-  blogArticles.map((article) => [
+  blogMetadata.map((article) => [
     `article-${article.id}`,
     {
-      el: getBlogArticlePath(article, "el"),
-      en: getBlogArticlePath(article, "en"),
+      el: "/blog/" + article.slug.el,
+      en: "/en/blog/" + article.slug.en,
     },
   ]),
 );

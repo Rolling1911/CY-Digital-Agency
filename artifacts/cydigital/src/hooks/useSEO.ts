@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "wouter";
 import { languageRoutes } from "@/lib/languageRoutes";
-import { getBlogArticleByPath } from "@/content/blogArticles";
+import { getBlogMetadataByPath } from "@/content/blogMetadata";
 
 const SITE_URL = "https:" + "/" + "/" + "cydigital.agency";
 
@@ -55,7 +55,7 @@ export function useSEO({ title, description, path }: SEOOptions) {
   useEffect(() => {
     const currentPath = normalizePath(location);
     const basePath = normalizePath(path);
-    const article = getBlogArticleByPath(currentPath);
+    const article = getBlogMetadataByPath(currentPath);
     const currentLanguage =
       currentPath === "/en" || currentPath.startsWith("/en/")
         ? "en"

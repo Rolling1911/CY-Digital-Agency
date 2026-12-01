@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import {
   MonitorSmartphone,
   Share2,
@@ -75,7 +75,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
       <div className="mx-auto max-w-[1440px] px-5 md:px-8 lg:px-12 xl:px-16">
         {showHeading && (
           <div className="mb-14 grid items-end gap-6 md:mb-16 md:grid-cols-[1fr_0.65fr]">
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -103,19 +103,19 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
                   </>
                 )}
               </h2>
-            </motion.div>
+            </m.div>
 
-            <motion.p
+            <m.p
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.12 }}
-              className="max-w-[430px] pb-1 text-[14px] leading-[1.9] text-[#171717]/60 md:justify-self-end md:text-[15px]"
+              className="max-w-[430px] pb-1 text-[14px] leading-[1.9] text-[#171717]/70 md:justify-self-end md:text-[15px]"
             >
               {isGreek
                 ? "Από την κατασκευή ιστοσελίδων και τη διαχείριση social media μέχρι το branding και την ψηφιακή διαφήμιση, βοηθάμε επιχειρήσεις σε όλη την Κύπρο να αναπτύξουν την online παρουσία τους."
                 : "From website development and social media management to branding and digital advertising, we help businesses across Cyprus build a professional online presence."}
-            </motion.p>
+            </m.p>
           </div>
         )}
 
@@ -124,7 +124,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
             const Icon = service.icon;
 
             return (
-              <motion.div
+              <m.div
                 key={service.number}
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -152,7 +152,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
                       <Icon size={23} strokeWidth={1.6} />
                     </span>
 
-                    <span className="text-[10px] font-bold tracking-[0.16em] text-[#171717]/30">
+                    <span className="text-[10px] font-bold tracking-[0.16em] text-[#171717]/70">
                       /{service.number}
                     </span>
                   </div>
@@ -161,17 +161,17 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
                     {service.title}
                   </h3>
 
-                  <p className="mt-3 max-w-[340px] text-[13px] leading-[1.8] text-[#171717]/55">
+                  <p className="mt-3 max-w-[340px] text-[13px] leading-[1.8] text-[#171717]/70">
                     {service.description}
                   </p>
 
                   <div className="mt-auto flex items-center justify-between pt-7">
-                    <span className="text-[9px] font-bold uppercase tracking-[0.17em] text-[#171717]/40 transition-colors group-hover:text-[#3155F5]">
+                    <span className="text-[9px] font-bold uppercase tracking-[0.17em] text-[#171717]/70 transition-colors group-hover:text-[#3155F5]">
                       {isGreek ? "ΜΑΘΕΤΕ ΠΕΡΙΣΣΟΤΕΡΑ" : "EXPLORE SERVICE"}
                     </span>
                     <ArrowUpRight
                       size={18}
-                      className="text-[#171717]/40 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#3155F5]"
+                      className="text-[#171717]/70 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#3155F5]"
                     />
                   </div>
 
@@ -181,7 +181,7 @@ export function Services({ showHeading = true }: { showHeading?: boolean }) {
                     style={{ backgroundColor: service.color }}
                   />
                 </Link>
-              </motion.div>
+              </m.div>
             );
           })}
         </div>

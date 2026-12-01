@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import type { LucideIcon } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -72,7 +72,7 @@ export function ServiceDetailPage({
           />
 
           <div className="relative mx-auto max-w-[1440px] px-5 pb-16 pt-32 md:px-8 md:pb-20 lg:px-12 xl:px-16">
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
@@ -107,13 +107,13 @@ export function ServiceDetailPage({
                 {language === "el" ? "Ζητήστε Προσφορά" : "Request a Quote"}
                 <span aria-hidden="true">↗</span>
               </a>
-            </motion.div>
+            </m.div>
           </div>
         </section>
 
         <section className="bg-white py-16 md:py-24">
           <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-start gap-12 px-5 md:px-8 lg:grid-cols-[1fr_0.85fr] lg:gap-20 lg:px-12">
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -138,9 +138,9 @@ export function ServiceDetailPage({
                   {paragraph}
                 </p>
               ))}
-            </motion.div>
+            </m.div>
 
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -163,7 +163,7 @@ export function ServiceDetailPage({
                   </div>
                 ))}
               </div>
-            </motion.div>
+            </m.div>
           </div>
         </section>
 

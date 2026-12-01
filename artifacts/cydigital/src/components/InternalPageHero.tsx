@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 
 interface InternalPageHeroProps {
   eyebrow: string;
@@ -24,7 +24,7 @@ export function InternalPageHero({
         }}
       />
       <div className="relative mx-auto max-w-[1440px] px-5 pb-14 pt-32 text-center md:px-8 md:pb-16 lg:px-12">
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
@@ -44,7 +44,7 @@ export function InternalPageHero({
           <p className="mx-auto mt-6 max-w-2xl text-base leading-[1.85] text-[#171717]/65 md:text-lg">
             {subtitle}
           </p>
-        </motion.div>
+        </m.div>
       </div>
     </section>
   );

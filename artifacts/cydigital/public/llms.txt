@@ -1,0 +1,59 @@
+# CY Digital Agency
+
+> CY Digital Agency is a digital agency based in Larnaca, Cyprus, providing professional website development, e-commerce, SEO, branding, social media management and digital marketing services to businesses across Cyprus.
+
+## Business Information
+
+- Business name: CY Digital Agency
+- Location: Larnaca, Cyprus
+- Service area: Cyprus
+- Languages: Greek and English
+- Website: https://cydigital.agency
+- Email: info@cydigital.agency
+- Telephone: +357 94 344355
+
+## Main Services
+
+- [Website Development](https://cydigital.agency/en/services/website-development): Professional responsive websites, business websites and e-commerce development.
+- [Web Design Larnaca](https://cydigital.agency/en/web-design-larnaca): Website development and local digital solutions for businesses in Larnaca.
+- [Social Media Management](https://cydigital.agency/en/services/social-media): Social media strategy, management and content.
+- [Graphic Design](https://cydigital.agency/en/services/graphic-design): Visual identity, branding and graphic design.
+- [Content Creation](https://cydigital.agency/en/services/content-creation): Professional digital content for businesses.
+- [All Services](https://cydigital.agency/en/services): Overview of available digital services.
+
+## Website Packages and Pricing
+
+- Starter Website: From EUR 390.
+- Professional Website: From EUR 690.
+- Business Website: From EUR 1090.
+- E-commerce Website: From EUR 1090.
+- Custom Website: Individual quotation.
+
+[Full Packages and Pricing](https://cydigital.agency/en/packages)
+
+## Educational Resources
+
+- [Complete Guide to Web Design in Cyprus](https://cydigital.agency/en/blog/web-design-guide-cyprus)
+- [How to Choose a Web Design Agency in Cyprus](https://cydigital.agency/en/blog/choose-web-design-agency-cyprus)
+- [How Much Does a Website Cost in Cyprus?](https://cydigital.agency/en/blog/website-cost-cyprus)
+- [English Blog](https://cydigital.agency/en/blog)
+- [Greek Blog](https://cydigital.agency/blog)
+
+## Greek Language Resources
+
+- [Αρχική Σελίδα](https://cydigital.agency/)
+- [Κατασκευή Ιστοσελίδων Κύπρος](https://cydigital.agency/ypiresies/kataskevi-istoselidas)
+- [Κατασκευή Ιστοσελίδων Λάρνακα](https://cydigital.agency/kataskevi-istoselidon-larnaka)
+- [Υπηρεσίες](https://cydigital.agency/ypiresies)
+- [Πακέτα και Τιμές](https://cydigital.agency/paketa)
+- [Επικοινωνία](https://cydigital.agency/epikoinonia)
+
+## Company and Contact
+
+- [About CY Digital Agency](https://cydigital.agency/en/about)
+- [Contact CY Digital Agency](https://cydigital.agency/en/contact)
+
+## Optional
+
+- [XML Sitemap](https://cydigital.agency/sitemap.xml)
+- [Robots Policy](https://cydigital.agency/robots.txt)

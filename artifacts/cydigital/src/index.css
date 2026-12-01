@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -102,8 +101,8 @@
   --sidebar-accent-foreground: 0 0% 9%;
   --sidebar-ring: 229 91% 58%;
 
-  --app-font-sans: 'DM Sans', sans-serif;
-  --app-font-serif: 'Manrope', sans-serif;
+  --app-font-sans: 'DM Sans Variable', sans-serif;
+  --app-font-serif: 'Manrope Variable', sans-serif;
   --app-font-mono: Menlo, monospace;
 
   --radius: .5rem;

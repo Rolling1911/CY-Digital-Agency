@@ -1,5 +1,6 @@
+import { publishPackageSelection } from "@/lib/packageSelection";
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { m, AnimatePresence } from "framer-motion";
 import { Check, ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -118,18 +119,14 @@ export function Packages() {
     packages.find((pkg) => pkg.id === selectedId) ?? packages[0];
 
   const selectPackageAndContact = () => {
-    window.dispatchEvent(
-      new CustomEvent("cy-digital-package-selected", {
-        detail: {
-          name: selectedPackage.name,
-          price: selectedPackage.price
-            ? `${isGreek ? "Από" : "From"} ${selectedPackage.price}`
-            : isGreek
-              ? "Κατόπιν επικοινωνίας"
-              : "Contact us",
-        },
-      }),
-    );
+    publishPackageSelection({
+      name: selectedPackage.name,
+      price: selectedPackage.price
+        ? `${isGreek ? "Από" : "From"} ${selectedPackage.price}`
+        : isGreek
+          ? "Κατόπιν επικοινωνίας"
+          : "Contact us",
+    });
 
     document.querySelector("#contact")?.scrollIntoView({
       behavior: "smooth",
@@ -141,7 +138,7 @@ export function Packages() {
     <section id="packages" className="bg-[#F7F5EF] py-20 md:py-28">
       <div className="mx-auto max-w-[1440px] px-5 md:px-8 lg:px-12 xl:px-16">
         <div className="mb-12 text-center md:mb-14">
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -153,9 +150,9 @@ export function Packages() {
               {isGreek ? "ΣΥΝΕΡΓΑΣΙΑ" : "WORK WITH US"}
             </span>
             <span className="h-[2px] w-7 bg-[#FF6633]" />
-          </motion.div>
+          </m.div>
 
-          <motion.h2
+          <m.h2
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -164,19 +161,19 @@ export function Packages() {
           >
             {isGreek ? "Πακέτα Ιστοσελίδων" : "Website Packages"}
             <span className="text-[#3155F5]">.</span>
-          </motion.h2>
+          </m.h2>
 
-          <motion.p
+          <m.p
             initial={{ opacity: 0, y: 14 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.16 }}
-            className="mx-auto mt-5 max-w-[560px] text-[14px] leading-[1.9] text-[#171717]/55"
+            className="mx-auto mt-5 max-w-[560px] text-[14px] leading-[1.9] text-[#171717]/70"
           >
             {isGreek
               ? "Επιλέξτε το πακέτο που ανταποκρίνεται στις ανάγκες της επιχείρησής σας."
               : "Choose the website package that matches your business needs."}
-          </motion.p>
+          </m.p>
         </div>
 
         <div className="mb-7 grid grid-cols-1 items-start gap-4 sm:grid-cols-2 lg:hidden">
@@ -212,7 +209,7 @@ export function Packages() {
 
                 <AnimatePresence initial={false}>
                   {isSelected && (
-                    <motion.article
+                    <m.article
                       key={pkg.id}
                       initial={{ opacity: 0, height: 0 }}
                       animate={{ opacity: 1, height: "auto" }}
@@ -229,7 +226,7 @@ export function Packages() {
                           {selectedPackage.name}
                         </h3>
 
-                        <p className="mt-4 text-[13px] leading-[1.8] text-[#171717]/60">
+                        <p className="mt-4 text-[13px] leading-[1.8] text-[#171717]/70">
                           {selectedPackage.description}
                         </p>
 
@@ -245,7 +242,7 @@ export function Packages() {
                           </div>
 
                           {selectedPackage.price && (
-                            <p className="mt-2 text-[11px] text-[#171717]/45">
+                            <p className="mt-2 text-[11px] text-[#171717]/70">
                               {isGreek ? "+ ΦΠΑ, όπου εφαρμόζεται" : "+ VAT, where applicable"}
                             </p>
                           )}
@@ -283,7 +280,7 @@ export function Packages() {
                           <ArrowUpRight size={18} className="shrink-0" />
                         </button>
                       </div>
-                    </motion.article>
+                    </m.article>
                   )}
                 </AnimatePresence>
               </div>
@@ -327,7 +324,7 @@ export function Packages() {
 
           <AnimatePresence initial={false}>
             {selectedId && (
-              <motion.article
+              <m.article
                 key={selectedPackage.id}
                 initial={{ opacity: 0, height: 0, y: 8 }}
                 animate={{ opacity: 1, height: "auto", y: 0 }}
@@ -344,7 +341,7 @@ export function Packages() {
                       <h3 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.05em] text-[#171717]">
                         {selectedPackage.name}
                       </h3>
-                      <p className="mt-4 max-w-3xl text-[14px] leading-[1.9] text-[#171717]/60">
+                      <p className="mt-4 max-w-3xl text-[14px] leading-[1.9] text-[#171717]/70">
                         {selectedPackage.description}
                       </p>
                       <div className="mt-7 border-t border-[#171717]/10 pt-5">
@@ -357,7 +354,7 @@ export function Packages() {
                             : isGreek ? "Κατόπιν επικοινωνίας" : "Contact us"}
                         </div>
                         {selectedPackage.price && (
-                          <p className="mt-2 text-[11px] text-[#171717]/45">
+                          <p className="mt-2 text-[11px] text-[#171717]/70">
                             {isGreek ? "+ ΦΠΑ, όπου εφαρμόζεται" : "+ VAT, where applicable"}
                           </p>
                         )}
@@ -395,22 +392,22 @@ export function Packages() {
                     </div>
                   </div>
                 </div>
-              </motion.article>
+              </m.article>
             )}
           </AnimatePresence>
         </div>
 
-        <motion.p
+        <m.p
           initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.25 }}
-          className="mt-9 text-center text-[11px] leading-[1.8] text-[#171717]/45"
+          className="mt-9 text-center text-[11px] leading-[1.8] text-[#171717]/70"
         >
           {isGreek
             ? "Οι τιμές είναι ενδεικτικές τιμές εκκίνησης και δεν περιλαμβάνουν ΦΠΑ, όπου εφαρμόζεται. Η τελική τιμή εξαρτάται από τις απαιτήσεις και το συμφωνημένο εύρος του έργου."
             : "All prices are starting prices and exclude VAT, where applicable. Final pricing depends on project requirements and agreed scope."}
-        </motion.p>
+        </m.p>
       </div>
     </section>
   );

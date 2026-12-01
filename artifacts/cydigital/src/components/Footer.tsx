@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import {
   ArrowUpRight,
   Instagram,
@@ -84,7 +84,7 @@ export function Footer() {
       </div>
 
       <div className="mx-auto max-w-[1440px] px-6 md:px-10 lg:px-16">
-        <motion.div
+        <m.div
           className="relative border-b border-white/10 py-16 md:py-20 lg:py-24"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -102,7 +102,7 @@ export function Footer() {
                 : "Ready to create something exceptional?"}
             </h2>
 
-            <p className="mt-5 max-w-xl text-sm leading-7 text-white/55 md:text-base">
+            <p className="mt-5 max-w-xl text-sm leading-7 text-white/65 md:text-base">
               {isGreek
                 ? "Ας συζητήσουμε την ιδέα σας και ας τη μετατρέψουμε σε μια δυνατή ψηφιακή παρουσία."
                 : "Let's talk about your ideas and turn them into a stronger digital presence for your business."}
@@ -120,9 +120,9 @@ export function Footer() {
           <div className="pointer-events-none absolute bottom-12 right-0 hidden select-none text-[180px] font-semibold leading-none tracking-[-0.1em] text-white/[0.025] xl:block">
             CY
           </div>
-        </motion.div>
+        </m.div>
 
-        <motion.div
+        <m.div
           className="grid grid-cols-1 gap-12 py-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_0.85fr_1.1fr_1.1fr] lg:gap-10 lg:py-16"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -132,20 +132,22 @@ export function Footer() {
           <div>
             <a href={getLanguageRoute("home", language)} className="inline-flex items-center">
               <img
-                src="/images/logo-agency-transparent.png"
+                src="/images/logo-agency-transparent.webp"
+                width={700}
+                height={234}
                 alt="CY Digital Agency"
                 className="h-auto w-[210px] object-contain brightness-0 invert"
               />
             </a>
 
-            <p className="mt-6 max-w-[310px] text-sm leading-7 text-white/55">
+            <p className="mt-6 max-w-[310px] text-sm leading-7 text-white/65">
               {isGreek
                 ? "Δημιουργούμε ψηφιακές εμπειρίες με στρατηγική, δημιουργικότητα και τεχνολογία που βοηθούν τις επιχειρήσεις να εξελίσσονται."
                 : "We create digital experiences through strategy, creativity and technology, helping businesses move forward."}
             </p>
 
             <div className="mt-8">
-              <p className="mb-4 text-[10px] font-semibold uppercase tracking-[0.22em] text-white/40">
+              <p className="mb-4 text-[10px] font-semibold uppercase tracking-[0.22em] text-white/65">
                 {isGreek ? "Ακολουθήστε μας" : "Follow us"}
               </p>
               <div className="flex gap-3">
@@ -174,7 +176,7 @@ export function Footer() {
                 <a
                   key={href}
                   href={href}
-                  className="w-fit text-sm text-white/55 transition-colors duration-200 hover:text-white"
+                  className="w-fit text-sm text-white/65 transition-colors duration-200 hover:text-white"
                 >
                   {label}
                 </a>
@@ -191,7 +193,7 @@ export function Footer() {
                 <a
                   key={href}
                   href={href}
-                  className="w-fit text-sm text-white/55 transition-colors duration-200 hover:text-white"
+                  className="w-fit text-sm text-white/65 transition-colors duration-200 hover:text-white"
                 >
                   {label}
                 </a>
@@ -213,7 +215,7 @@ export function Footer() {
                       strokeWidth={1.6}
                       className="mt-0.5 shrink-0 text-[#8FA2FF]"
                     />
-                    <span className="text-sm leading-6 text-white/55 transition-colors group-hover:text-white">
+                    <span className="text-sm leading-6 text-white/65 transition-colors group-hover:text-white">
                       {text}
                     </span>
                   </>
@@ -243,11 +245,11 @@ export function Footer() {
               <ArrowUpRight size={16} />
             </a>
           </div>
-        </motion.div>
+        </m.div>
 
         <div className="border-t border-white/10 py-7">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-xs text-white/40">
+            <p className="text-xs text-white/65">
               © {new Date().getFullYear()}{" "}
               <span className="font-semibold text-white/75">CY Digital</span>
               {" · "}
@@ -256,7 +258,7 @@ export function Footer() {
                 : "All rights reserved."}
             </p>
 
-            <p className="text-xs text-white/40">
+            <p className="text-xs text-white/65">
               {isGreek
                 ? "Σχεδιασμένο με σκοπό. Δημιουργημένο με προσοχή."
                 : "Designed with purpose. Built with care."}

@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import {
   Lightbulb,
   Palette,
@@ -79,7 +79,7 @@ export function WhyUs() {
 
       <div className="container relative z-10 mx-auto px-5 md:px-8">
         <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
-          <motion.div
+          <m.div
             initial={{ opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -120,23 +120,23 @@ export function WhyUs() {
             </a>
 
             <div className="mt-14 hidden border-t border-[#171717]/15 pt-6 sm:block">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#171717]/40">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#171717]/70">
                 CY DIGITAL AGENCY
               </p>
-              <p className="mt-2 text-sm text-[#171717]/60">
+              <p className="mt-2 text-sm text-[#171717]/70">
                 {language === "el"
                   ? "Στρατηγική. Δημιουργικότητα. Ψηφιακή ανάπτυξη."
                   : "Strategy. Creativity. Digital growth."}
               </p>
             </div>
-          </motion.div>
+          </m.div>
 
           <div className="grid gap-3 sm:grid-cols-2">
             {reasons.map((reason, index) => {
               const Icon = reason.icon;
 
               return (
-                <motion.div
+                <m.div
                   key={reason.number}
                   initial={{ opacity: 0, y: 22 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -149,7 +149,7 @@ export function WhyUs() {
                       <Icon size={21} strokeWidth={1.6} />
                     </div>
 
-                    <span className="text-xs tracking-widest text-[#171717]/30">
+                    <span className="text-xs tracking-widest text-[#171717]/70">
                       / {reason.number}
                     </span>
                   </div>
@@ -158,10 +158,10 @@ export function WhyUs() {
                     {reason.title}
                   </h3>
 
-                  <p className="text-sm leading-7 text-[#171717]/60">
+                  <p className="text-sm leading-7 text-[#171717]/70">
                     {reason.desc}
                   </p>
-                </motion.div>
+                </m.div>
               );
             })}
           </div>

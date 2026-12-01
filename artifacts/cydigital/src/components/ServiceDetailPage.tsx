@@ -10,7 +10,14 @@ interface ServiceCopy {
   title: string;
   subtitle: string;
   heading: string;
-  paragraphs: [string, string];
+  paragraphs: string[];
+  sections?: {
+    heading: string;
+    paragraphs?: string[];
+    items?: { title: string; description: string }[];
+  }[];
+  faqs?: { question: string; answer: string }[];
+  showPackagesLink?: boolean;
   featuresHeading: string;
   features: string[];
   seoTitle: string;
@@ -159,6 +166,105 @@ export function ServiceDetailPage({
             </motion.div>
           </div>
         </section>
+
+
+        {copy.sections?.map((section, index) => (
+          <section
+            key={section.heading}
+            className={`border-t border-[#171717]/10 py-16 md:py-24 ${
+              index % 2 === 0 ? "bg-[#F7F5EF]" : "bg-white"
+            }`}
+          >
+            <div className="mx-auto max-w-[1280px] px-5 md:px-8 lg:px-12">
+              <h2 className="max-w-3xl text-3xl font-extrabold tracking-[-0.055em] md:text-4xl">
+                {section.heading}
+              </h2>
+              {section.paragraphs?.map((paragraph) => (
+                <p key={paragraph} className="mt-6 max-w-3xl text-[15px] leading-[1.9] text-[#171717]/70">
+                  {paragraph}
+                </p>
+              ))}
+              {section.items && (
+                <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                  {section.items.map((item) => (
+                    <article key={item.title} className="border border-[#171717]/10 bg-white p-7">
+                      <div className="mb-5 h-[2px] w-8 bg-[#FF6633]" />
+                      <h3 className="text-xl font-extrabold tracking-[-0.04em]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-4 text-sm leading-[1.85] text-[#171717]/70">
+                        {item.description}
+                      </p>
+                    </article>
+                  ))}
+                </div>
+              )}
+            </div>
+          </section>
+        ))}
+
+        {copy.showPackagesLink && (
+          <section className="border-t border-[#171717]/10 bg-white py-16 md:py-24">
+            <div className="mx-auto max-w-[1280px] px-5 md:px-8 lg:px-12">
+              <h2 className="text-3xl font-extrabold tracking-[-0.055em] md:text-4xl">
+                {language === "el"
+                  ? "Πόσο κοστίζει μια ιστοσελίδα στην Κύπρο;"
+                  : "How much does a website cost in Cyprus?"}
+              </h2>
+              <p className="mt-6 max-w-3xl text-[15px] leading-[1.9] text-[#171717]/70">
+                {language === "el"
+                  ? "Το κόστος εξαρτάται από τον αριθμό σελίδων, τον σχεδιασμό, τις λειτουργίες και τις ανάγκες της επιχείρησής σας. Δείτε τα διαθέσιμα πακέτα μας και ζητήστε εξατομικευμένη προσφορά."
+                  : "Website pricing depends on the number of pages, design, functionality and your business requirements. Explore our website packages and request a tailored quotation."}
+              </p>
+              <a
+                href={getLanguageRoute("packages", language)}
+                className="mt-8 inline-flex rounded-full bg-[#3155F5] px-7 py-4 text-xs font-bold uppercase tracking-wider text-white"
+              >
+                {language === "el" ? "Δείτε τα πακέτα μας" : "View Website Packages"}
+              </a>
+            </div>
+          </section>
+        )}
+
+        {copy.faqs && copy.faqs.length > 0 && (
+          <section className="border-t border-[#171717]/10 bg-[#F7F5EF] py-16 md:py-24">
+            <div className="mx-auto max-w-[960px] px-5 md:px-8">
+              <h2 className="mb-10 text-3xl font-extrabold tracking-[-0.055em] md:text-4xl">
+                {language === "el" ? "Συχνές Ερωτήσεις" : "Frequently Asked Questions"}
+              </h2>
+              <div className="flex flex-col gap-3">
+                {copy.faqs.map((faq) => (
+                  <details key={faq.question} className="border border-[#171717]/10 bg-white p-6">
+                    <summary className="cursor-pointer font-bold">
+                      {faq.question}
+                    </summary>
+                    <p className="mt-4 text-sm leading-[1.85] text-[#171717]/70">
+                      {faq.answer}
+                    </p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {copy.sections && (
+          <section className="bg-[#171717] py-16 text-white md:py-24">
+            <div className="mx-auto max-w-[960px] px-5 text-center md:px-8">
+              <h2 className="text-3xl font-extrabold tracking-[-0.055em] md:text-5xl">
+                {language === "el"
+                  ? "Ας δημιουργήσουμε την επόμενη ιστοσελίδα σας."
+                  : "Let's build your next website."}
+              </h2>
+              <a
+                href={getLanguageRoute("contact", language)}
+                className="mt-8 inline-flex rounded-full bg-[#3155F5] px-8 py-4 text-xs font-bold uppercase tracking-wider text-white"
+              >
+                {language === "el" ? "Ζητήστε Προσφορά" : "Request a Quote"}
+              </a>
+            </div>
+          </section>
+        )}
 
         <section className="border-t border-[#171717]/10 bg-[#F7F5EF] py-14">
           <div className="mx-auto max-w-[1280px] px-5 text-center md:px-8 lg:px-12">

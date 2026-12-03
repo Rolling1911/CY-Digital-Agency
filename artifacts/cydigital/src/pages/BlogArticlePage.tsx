@@ -1,3 +1,4 @@
+import { serviceAreas } from "@/lib/serviceAreas";
 import { useLocation } from "wouter";
 import {
   ArrowLeft,
@@ -220,19 +221,17 @@ function ArticleContent({
                 <div className="space-y-4">
                   {[
                     {
-                      page: "websiteDevelopment",
+                      page: "websiteDevelopment" as const,
                       label: isGreek
                         ? "Κατασκευή Ιστοσελίδων στην Κύπρο"
                         : "Website Design & Development in Cyprus",
                     },
+                    ...serviceAreas.map((area) => ({
+                      page: area.page,
+                      label: isGreek ? `Κατασκευή ιστοσελίδων · ${area.el}` : `Web design · ${area.en}`,
+                    })),
                     {
-                      page: "webDesignLarnaca",
-                      label: isGreek
-                        ? "Κατασκευή Ιστοσελίδων στη Λάρνακα"
-                        : "Web Design in Larnaca",
-                    },
-                    {
-                      page: "packages",
+                      page: "packages" as const,
                       label: isGreek
                         ? "Πακέτα και Τιμές Ιστοσελίδων"
                         : "Website Packages & Pricing",
@@ -241,7 +240,7 @@ function ArticleContent({
                     <a
                       key={page}
                       href={getLanguageRoute(
-                        page as "websiteDevelopment" | "webDesignLarnaca" | "packages",
+                        page,
                         language,
                       )}
                       className="flex items-center justify-between gap-4 border-b border-[#171717]/10 pb-4 text-sm font-semibold hover:text-[#3155F5]"

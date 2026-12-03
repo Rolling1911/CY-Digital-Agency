@@ -14,6 +14,9 @@ const ContactPage = lazy(() => import("@/pages/ContactPage"));
 const WebDesignPage = lazy(() => import("@/pages/WebDesignPage"));
 const LarnacaWebDesignPage = lazy(() => import("@/pages/LarnacaWebDesignPage"));
 const NicosiaWebDesignPage = lazy(() => import("@/pages/NicosiaWebDesignPage"));
+const LimassolWebDesignPage = lazy(() => import("@/pages/LimassolWebDesignPage"));
+const PaphosWebDesignPage = lazy(() => import("@/pages/PaphosWebDesignPage"));
+const FamagustaWebDesignPage = lazy(() => import("@/pages/FamagustaWebDesignPage"));
 const SocialMediaPage = lazy(() => import("@/pages/SocialMediaPage"));
 const GraphicDesignPage = lazy(() => import("@/pages/GraphicDesignPage"));
 const ContentCreationPage = lazy(() => import("@/pages/ContentCreationPage"));
@@ -63,6 +66,13 @@ function Router() {
         <Route path="/en/web-design-larnaca" component={LarnacaWebDesignPage} />
         <Route path="/kataskevi-istoselidon-lefkosia" component={NicosiaWebDesignPage} />
         <Route path="/en/web-design-nicosia" component={NicosiaWebDesignPage} />
+
+        <Route path="/kataskevi-istoselidon-lemesos" component={LimassolWebDesignPage} />
+        <Route path="/en/web-design-limassol" component={LimassolWebDesignPage} />
+        <Route path="/kataskevi-istoselidon-pafos" component={PaphosWebDesignPage} />
+        <Route path="/en/web-design-paphos" component={PaphosWebDesignPage} />
+        <Route path="/kataskevi-istoselidon-ammochostos" component={FamagustaWebDesignPage} />
+        <Route path="/en/web-design-famagusta" component={FamagustaWebDesignPage} />
 
         <Route path="/ypiresies/social-media" component={SocialMediaPage} />
         <Route path="/en/services/social-media" component={SocialMediaPage} />

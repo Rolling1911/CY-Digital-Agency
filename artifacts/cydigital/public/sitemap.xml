@@ -116,6 +116,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-lefkosia" />
   </url>
   <url>
+    <loc>https://cydigital.agency/kataskevi-istoselidon-lemesos</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-lemesos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-limassol" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-lemesos" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/web-design-limassol</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-lemesos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-limassol" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-lemesos" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/kataskevi-istoselidon-pafos</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-pafos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-paphos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-pafos" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/web-design-paphos</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-pafos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-paphos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-pafos" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/kataskevi-istoselidon-ammochostos</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-ammochostos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-famagusta" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-ammochostos" />
+  </url>
+  <url>
+    <loc>https://cydigital.agency/en/web-design-famagusta</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/kataskevi-istoselidon-ammochostos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/web-design-famagusta" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cydigital.agency/kataskevi-istoselidon-ammochostos" />
+  </url>
+  <url>
     <loc>https://cydigital.agency/ypiresies/social-media</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://cydigital.agency/ypiresies/social-media" />
     <xhtml:link rel="alternate" hreflang="en" href="https://cydigital.agency/en/services/social-media" />

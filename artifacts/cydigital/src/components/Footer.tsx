@@ -1,3 +1,4 @@
+import { serviceAreas } from "@/lib/serviceAreas";
 import { m } from "framer-motion";
 import {
   ArrowUpRight,
@@ -55,16 +56,10 @@ export function Footer() {
     },
   ];
 
-  const areaLinks = [
-    {
-      label: isGreek ? "Λάρνακα" : "Larnaca",
-      href: getLanguageRoute("webDesignLarnaca", language),
-    },
-    {
-      label: isGreek ? "Λευκωσία" : "Nicosia",
-      href: getLanguageRoute("webDesignNicosia", language),
-    },
-  ];
+  const areaLinks = serviceAreas.map((area) => ({
+    label: area[language],
+    href: getLanguageRoute(area.page, language),
+  }));
 
   const contactItems = [
     {

@@ -41,6 +41,18 @@ export const languageRoutes = {
     el: "/kataskevi-istoselidon-lefkosia",
     en: "/en/web-design-nicosia",
   },
+  webDesignLimassol: {
+    el: "/kataskevi-istoselidon-lemesos",
+    en: "/en/web-design-limassol",
+  },
+  webDesignPaphos: {
+    el: "/kataskevi-istoselidon-pafos",
+    en: "/en/web-design-paphos",
+  },
+  webDesignFamagusta: {
+    el: "/kataskevi-istoselidon-ammochostos",
+    en: "/en/web-design-famagusta",
+  },
   socialMedia: {
     el: "/ypiresies/social-media",
     en: "/en/services/social-media",

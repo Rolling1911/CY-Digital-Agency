@@ -68,7 +68,7 @@ export function Header() {
     <button
       type="button"
       onClick={toggleLanguage}
-      aria-label={language === "el" ? "Switch to English" : "Switch to Greek"}
+      aria-label={language === "el" ? "EL / EN — Αλλαγή στα αγγλικά" : "EL / EN — Switch to Greek"}
       className="inline-flex items-center gap-1 rounded-full border border-[#171717]/15 px-3 py-2 text-[11px] font-bold tracking-wider text-[#171717] transition-colors hover:border-[#3155F5] hover:text-[#3155F5]"
       data-testid="button-language-switch"
     >

@@ -18,6 +18,14 @@ export default function ContentCreationPage() {
       ? "Professional photography and video production for businesses in Cyprus. Create content that elevates your brand and connects with your audience."
       : "Επαγγελματική φωτογράφιση και βίντεο για επιχειρήσεις στην Κύπρο. Περιεχόμενο που αναδεικνύει το brand σας και αυξάνει τις πωλήσεις.",
     path: "/ypiresies/dimioyrgia-periekhomenou",
+    service: {
+      name: isEnglish
+        ? "Content Creation in Cyprus"
+        : "Δημιουργία Περιεχομένου στην Κύπρο",
+      description: isEnglish
+        ? "Professional photography and video that bring your brand to life."
+        : "Επαγγελματικές φωτογραφίες & βίντεο που αναδεικνύουν το brand σας.",
+    },
   });
 
   const otherServices = [

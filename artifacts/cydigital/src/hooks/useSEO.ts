@@ -3,12 +3,30 @@ import { useLocation } from "wouter";
 import { languageRoutes } from "@/lib/languageRoutes";
 import { getBlogMetadataByPath } from "@/content/blogMetadata";
 
-const SITE_URL = "https:" + "/" + "/" + "cydigital.agency";
+import {
+  SITE_URL,
+  BUSINESS_ID,
+  getBusinessSchema,
+  getWebsiteSchema,
+  getPageSchema,
+  getServiceSchema,
+  getFAQSchema,
+  getPackageSchema,
+  getServiceCatalogueSchema,
+  getBreadcrumbSchema,
+  type BreadcrumbEntry,
+  type FAQEntry,
+} from "@/lib/structuredData";
 
 interface SEOOptions {
   title: string;
   description: string;
   path: string;
+  service?: {
+    name: string;
+    description: string;
+  };
+  faqs?: readonly FAQEntry[];
 }
 
 function normalizePath(path: string) {
@@ -49,7 +67,13 @@ function setLinkTag(rel: string, attributes: Record<string, string>) {
   });
 }
 
-export function useSEO({ title, description, path }: SEOOptions) {
+export function useSEO({
+  title,
+  description,
+  path,
+  service,
+  faqs,
+}: SEOOptions) {
   const [location] = useLocation();
 
   useEffect(() => {
@@ -82,7 +106,73 @@ export function useSEO({ title, description, path }: SEOOptions) {
 
     const canonical = `${SITE_URL}${canonicalPath}`;
 
+    const pageType =
+      basePath === languageRoutes.about.el
+        ? "AboutPage"
+        : basePath === languageRoutes.contact.el
+          ? "ContactPage"
+          : basePath === languageRoutes.blog.el ||
+              basePath === languageRoutes.services.el
+            ? "CollectionPage"
+            : "WebPage";
+
+    let structuredData = document.getElementById(
+      "site-structured-data",
+    ) as HTMLScriptElement | null;
+
+    if (!structuredData) {
+      structuredData = document.createElement("script");
+      structuredData.id = "site-structured-data";
+      structuredData.type = "application/ld+json";
+      document.head.appendChild(structuredData);
+    }
+
+    const districtByPath: Record<string, string> = {
+      [languageRoutes.webDesignLarnaca.el]: "Larnaca District",
+      [languageRoutes.webDesignNicosia.el]: "Nicosia District",
+      [languageRoutes.webDesignLimassol.el]: "Limassol District",
+      [languageRoutes.webDesignPaphos.el]: "Paphos District",
+      [languageRoutes.webDesignFamagusta.el]: "Famagusta District",
+    };
+
+    const pageSchema = getPageSchema({
+      canonicalUrl: canonical,
+      title,
+      description,
+      language: currentLanguage,
+      pageType,
+    });
+
+    const graph: object[] = [
+      getBusinessSchema(currentLanguage),
+      getWebsiteSchema(),
+      faqs?.length
+        ? {
+            ...pageSchema,
+            ...getFAQSchema(canonical, faqs),
+          }
+        : pageSchema,
+    ];
+
+    if (service) {
+      graph.push(
+        getServiceSchema({
+          canonicalUrl: canonical,
+          name: service.name,
+          description: service.description,
+          area: districtByPath[basePath],
+        }),
+      );
+    }
+
     document.title = title;
+
+    setMetaTag(
+      'meta[name="robots"]',
+      "name",
+      "robots",
+      "index, follow",
+    );
 
     setMetaTag('meta[name="description"]', "name", "description", description);
     setMetaTag('meta[property="og:title"]', "property", "og:title", title);
@@ -167,12 +257,7 @@ export function useSEO({ title, description, path }: SEOOptions) {
         articleContent.category,
       );
 
-      const schema = document.createElement("script");
-      schema.id = "blog-article-schema";
-      schema.type = "application/ld+json";
-
-      schema.textContent = JSON.stringify({
-        "@context": "https://schema.org",
+      graph.push({
         "@type": "BlogPosting",
         "@id": `${canonical}#article`,
         headline: articleContent.title,
@@ -183,21 +268,102 @@ export function useSEO({ title, description, path }: SEOOptions) {
         inLanguage: currentLanguage,
         articleSection: articleContent.category,
         author: {
-          "@type": "Organization",
-          name: article.author,
-          url: SITE_URL,
+          "@id": BUSINESS_ID,
         },
         publisher: {
-          "@id": SITE_URL,
+          "@id": BUSINESS_ID,
         },
         mainEntityOfPage: {
-          "@type": "WebPage",
-          "@id": canonical,
+          "@id": `${canonical}#webpage`,
         },
       });
-
-      document.head.appendChild(schema);
     }
+    const catalogueReferences: { "@id": string }[] = [];
+
+    if (
+      basePath === languageRoutes.home.el ||
+      basePath === languageRoutes.services.el
+    ) {
+      const serviceCatalogue = getServiceCatalogueSchema(
+        currentLanguage,
+      );
+
+      graph.push(serviceCatalogue);
+
+      catalogueReferences.push({
+        "@id": serviceCatalogue["@id"],
+      });
+    }
+
+    if (
+      basePath === languageRoutes.home.el ||
+      basePath === languageRoutes.packages.el
+    ) {
+      const packageCatalogue = getPackageSchema(
+        canonical,
+        currentLanguage,
+      );
+
+      graph.push(packageCatalogue);
+
+      catalogueReferences.push({
+        "@id": packageCatalogue["@id"],
+      });
+    }
+
+    if (catalogueReferences.length) {
+      Object.assign(graph[0], {
+        hasOfferCatalog: catalogueReferences,
+      });
+    }
+
+    if (
+      matchingRoute &&
+      currentPath === normalizePath(canonicalPath) &&
+      basePath !== languageRoutes.home.el
+    ) {
+      const isEnglish = currentLanguage === "en";
+
+      const breadcrumbs: BreadcrumbEntry[] = [
+        {
+          name: isEnglish ? "Home" : "Αρχική",
+          url: `${SITE_URL}${languageRoutes.home[currentLanguage]}`,
+        },
+      ];
+
+      if (article) {
+        breadcrumbs.push({
+          name: isEnglish ? "Blog" : "Άρθρα",
+          url: `${SITE_URL}${languageRoutes.blog[currentLanguage]}`,
+        });
+      } else if (service) {
+        breadcrumbs.push({
+          name: isEnglish ? "Services" : "Υπηρεσίες",
+          url: `${SITE_URL}${languageRoutes.services[currentLanguage]}`,
+        });
+      }
+
+      breadcrumbs.push({
+        name: articleContent?.title ?? service?.name ?? title.split("|")[0].trim(),
+        url: canonical,
+      });
+
+      graph.push(
+        getBreadcrumbSchema(canonical, breadcrumbs),
+      );
+
+      Object.assign(graph[2], {
+        breadcrumb: {
+          "@id": `${canonical}#breadcrumb`,
+        },
+      });
+    }
+
+    structuredData.textContent = JSON.stringify({
+      "@context": "https://schema.org",
+      "@graph": graph,
+    });
+
     setMetaTag('meta[property="og:site_name"]', "property", "og:site_name", "CYDigital");
 
     setLinkTag("canonical", { href: canonical });
@@ -225,5 +391,13 @@ export function useSEO({ title, description, path }: SEOOptions) {
 
     document.documentElement.lang =
       currentPath === "/en" || currentPath.startsWith("/en/") ? "en" : "el";
-  }, [location, title, description, path]);
+  }, [
+    location,
+    title,
+    description,
+    path,
+    service?.name,
+    service?.description,
+    faqs,
+  ]);
 }

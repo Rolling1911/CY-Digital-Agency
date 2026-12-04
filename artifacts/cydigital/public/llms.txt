@@ -1,65 +1,86 @@
 # CY Digital Agency
 
-> CY Digital Agency is a digital agency based in Larnaca, Cyprus, providing professional website development, e-commerce, SEO, branding, social media management and digital marketing services to businesses across Cyprus.
+> CY Digital Agency (also known as CYDigital) is a digital agency based in Larnaca, Cyprus, serving businesses across Cyprus with professional website design, custom website development, e-commerce, SEO, social media management, branding, graphic design and content creation. Services are available in Greek and English. Website packages start from EUR 390.
 
 ## Business Information
 
-- Business name: CY Digital Agency
-- Location: Larnaca, Cyprus
-- Service area: Cyprus
+- Official business name: CY Digital Agency
+- Alternative brand name: CYDigital
+- Based in: Larnaca, Cyprus
+- Service area: Larnaca, Nicosia, Limassol, Paphos and Famagusta District
 - Languages: Greek and English
 - Website: https://cydigital.agency
 - Email: info@cydigital.agency
 - Telephone: +357 94 344355
+- Instagram: https://www.instagram.com/cy_digital_agency/
+- Facebook: https://facebook.com/Cydigitalagaency1
 
-## Main Services
+## Core Services
 
-- [Website Development](https://cydigital.agency/en/services/website-development): Professional responsive websites, business websites and e-commerce development.
-- [Web Design Larnaca](https://cydigital.agency/en/web-design-larnaca): Website development and local digital solutions for businesses in Larnaca.
-- [Web Design Nicosia](https://cydigital.agency/en/web-design-nicosia): Corporate websites, e-commerce and digital solutions for businesses in Nicosia.
-- [Web design in Limassol](https://cydigital.agency/en/web-design-limassol)
-- [Web design in Paphos](https://cydigital.agency/en/web-design-paphos)
-- [Web design in Famagusta District](https://cydigital.agency/en/web-design-famagusta)
-- [Social Media Management](https://cydigital.agency/en/services/social-media): Social media strategy, management and content.
-- [Graphic Design](https://cydigital.agency/en/services/graphic-design): Visual identity, branding and graphic design.
-- [Content Creation](https://cydigital.agency/en/services/content-creation): Professional digital content for businesses.
-- [All Services](https://cydigital.agency/en/services): Overview of available digital services.
+- [Website Design and Development](https://cydigital.agency/en/services/website-development): Responsive business websites, custom website development, e-commerce and search engine optimization.
+- [Social Media Management](https://cydigital.agency/en/services/social-media): Social media strategy, management and content creation.
+- [Graphic Design and Branding](https://cydigital.agency/en/services/graphic-design): Visual identities, branding and professional graphic design.
+- [Content Creation](https://cydigital.agency/en/services/content-creation): Professional photography and video production for businesses.
+- [All Digital Services](https://cydigital.agency/en/services): Overview of the agency's digital services.
 
 ## Website Packages and Pricing
 
-- Starter Website: From EUR 390.
-- Professional Website: From EUR 690.
-- Business Website: From EUR 1090.
-- E-commerce Website: From EUR 1090.
-- Custom Website: Individual quotation.
+All listed prices are starting prices in EUR, excluding VAT where applicable. Final pricing depends on project requirements.
 
-[Full Packages and Pricing](https://cydigital.agency/en/packages)
+- Starter Website: From EUR 390. Single-page responsive website with essential business sections, basic SEO and contact form.
+- Professional Website: From EUR 690. Up to five pages, business information, services, contact page, Google Business Profile setup and page-level SEO.
+- Business Website: From EUR 1090. Up to ten pages, company and team information, services, news or blog functionality and galleries.
+- E-commerce Website: From EUR 1090. Product catalogue, categories, payment options, order management, shipping and administration dashboard.
+- Custom Website: Individual quotation. Custom development according to project requirements, with options such as booking functionality, additional languages and interactive features.
 
-## Educational Resources
+- [English Packages and Pricing](https://cydigital.agency/en/packages)
+- [Greek Packages and Pricing](https://cydigital.agency/paketa)
 
-- [Complete Guide to Web Design in Cyprus](https://cydigital.agency/en/blog/web-design-guide-cyprus)
-- [How to Choose a Web Design Agency in Cyprus](https://cydigital.agency/en/blog/choose-web-design-agency-cyprus)
-- [How Much Does a Website Cost in Cyprus?](https://cydigital.agency/en/blog/website-cost-cyprus)
-- [English Blog](https://cydigital.agency/en/blog)
-- [Greek Blog](https://cydigital.agency/blog)
+## Geographic Service Coverage
 
-## Greek Language Resources
+CY Digital Agency is based in Larnaca and serves businesses throughout Cyprus.
+
+- [Web Design Larnaca](https://cydigital.agency/en/web-design-larnaca): Professional websites and local digital solutions for businesses in Larnaca.
+- [Web Design Nicosia](https://cydigital.agency/en/web-design-nicosia): Corporate websites, e-commerce and digital solutions for businesses in Nicosia.
+- [Web Design Limassol](https://cydigital.agency/en/web-design-limassol): Website development for corporate, financial, shipping and retail businesses.
+- [Web Design Paphos](https://cydigital.agency/en/web-design-paphos): Websites for hospitality, tourism, property and local businesses.
+- [Web Design Famagusta District](https://cydigital.agency/en/web-design-famagusta): Websites for businesses in Paralimni, Ayia Napa, Protaras and the surrounding district.
+
+## English Educational Resources
+
+- [Complete Guide to Web Design in Cyprus](https://cydigital.agency/en/blog/web-design-guide-cyprus): A guide to professional website design and development.
+- [How to Choose a Web Design Agency in Cyprus](https://cydigital.agency/en/blog/choose-web-design-agency-cyprus): Factors businesses should consider when selecting a website development partner.
+- [How Much Does a Website Cost in Cyprus?](https://cydigital.agency/en/blog/website-cost-cyprus): Website pricing, project requirements and cost considerations.
+- [English Blog](https://cydigital.agency/en/blog): Digital insights and educational articles.
+
+## Greek Educational Resources
+
+- [Οδηγός Κατασκευής Ιστοσελίδων Κύπρος](https://cydigital.agency/blog/odigos-kataskevis-istoselidon-kypros)
+- [Επιλογή Εταιρείας Κατασκευής Ιστοσελίδων](https://cydigital.agency/blog/epilogi-etaireias-kataskevis-istoselidon)
+- [Κόστος Κατασκευής Ιστοσελίδας Κύπρος](https://cydigital.agency/blog/kostos-istoselidas-kypros)
+- [Άρθρα και Ψηφιακοί Οδηγοί](https://cydigital.agency/blog)
+
+## Greek Language Services
 
 - [Αρχική Σελίδα](https://cydigital.agency/)
+- [Όλες οι Υπηρεσίες](https://cydigital.agency/ypiresies)
 - [Κατασκευή Ιστοσελίδων Κύπρος](https://cydigital.agency/ypiresies/kataskevi-istoselidas)
 - [Κατασκευή Ιστοσελίδων Λάρνακα](https://cydigital.agency/kataskevi-istoselidon-larnaka)
-- [Κατασκευή Ιστοσελίδων Λευκωσία](https://cydigital.agency/kataskevi-istoselidon-lefkosia): Εταιρικές ιστοσελίδες και ηλεκτρονικά καταστήματα για επιχειρήσεις στη Λευκωσία.
-- [Κατασκευή ιστοσελίδων · Λεμεσός](https://cydigital.agency/kataskevi-istoselidon-lemesos)
-- [Κατασκευή ιστοσελίδων · Πάφος](https://cydigital.agency/kataskevi-istoselidon-pafos)
-- [Κατασκευή ιστοσελίδων · Επαρχία Αμμοχώστου](https://cydigital.agency/kataskevi-istoselidon-ammochostos)
-- [Υπηρεσίες](https://cydigital.agency/ypiresies)
-- [Πακέτα και Τιμές](https://cydigital.agency/paketa)
-- [Επικοινωνία](https://cydigital.agency/epikoinonia)
+- [Κατασκευή Ιστοσελίδων Λευκωσία](https://cydigital.agency/kataskevi-istoselidon-lefkosia)
+- [Κατασκευή Ιστοσελίδων Λεμεσός](https://cydigital.agency/kataskevi-istoselidon-lemesos)
+- [Κατασκευή Ιστοσελίδων Πάφος](https://cydigital.agency/kataskevi-istoselidon-pafos)
+- [Κατασκευή Ιστοσελίδων Επαρχία Αμμοχώστου](https://cydigital.agency/kataskevi-istoselidon-ammochostos)
+- [Social Media Management](https://cydigital.agency/ypiresies/social-media)
+- [Γραφιστικά και Branding](https://cydigital.agency/ypiresies/grafistika)
+- [Δημιουργία Περιεχομένου](https://cydigital.agency/ypiresies/dimioyrgia-periekhomenou)
 
 ## Company and Contact
 
+- [English Homepage](https://cydigital.agency/en)
 - [About CY Digital Agency](https://cydigital.agency/en/about)
 - [Contact CY Digital Agency](https://cydigital.agency/en/contact)
+- [Γιατί CYDigital](https://cydigital.agency/giati-emas)
+- [Επικοινωνία](https://cydigital.agency/epikoinonia)
 
 ## Optional
 

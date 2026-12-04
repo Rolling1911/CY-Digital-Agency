@@ -52,6 +52,11 @@ export function ServiceDetailPage({
     title: copy.seoTitle,
     description: copy.seoDescription,
     path,
+    service: {
+      name: copy.title,
+      description: copy.seoDescription,
+    },
+    faqs: copy.faqs,
   });
 
   return (
